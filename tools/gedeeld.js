@@ -11,7 +11,7 @@ const DEELICOON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" s
 
 // Vaste, leesbare bestandsnaam per spreuk: verandert niet als de volgorde in de lijst wijzigt.
 const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-  .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60).replace(/-$/, '');
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').replace(/^(.{1,80})(-.*)?$/, '$1').replace(/-[^-]*$/, (m, i, heel) => (heel.length < 80 ? m : ''));
 
 function leesVoorbeelden() {
   const lijst = [];
@@ -19,7 +19,7 @@ function leesVoorbeelden() {
   for (const regel of fs.readFileSync(path.join(root, 'tegeltjes/voorbeelden.txt'), 'utf8').split('\n')) {
     const r = regel.trim();
     if (!r || r.startsWith('#')) continue;
-    const m = r.match(/^\[(\w+)\]$/);
+    const m = r.match(/^\[([^\]]+)\]$/);
     if (m) thema = m[1]; else lijst.push({ thema, spreuk: r, slug: slug(r) });
   }
   const dubbel = lijst.map((t) => t.slug).filter((s, i, a) => a.indexOf(s) !== i);
@@ -131,4 +131,4 @@ ${JSON.stringify(ld, null, 2)}
 `;
 }
 
-module.exports = { root, SITE, esc, themanaam, DEELICOON, leesVoorbeelden, renderTegels, verklein, tegelpagina };
+module.exports = { root, SITE, esc, themanaam, slug, DEELICOON, leesVoorbeelden, renderTegels, verklein, tegelpagina };

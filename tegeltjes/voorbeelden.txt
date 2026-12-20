@@ -202,3 +202,342 @@ Teamwork is als iedereen doet wat ik zeg.
 Wie de bal toespeelt, wil hem meestal niet terug.
 De neuzen staan dezelfde kant op. Richting de uitgang.
 Het wij-gevoel is sterk. Zij doen het werk.
+[KLANT]
+De klant heeft altijd gelijk. Behalve als hij belt.
+Een tevreden klant komt terug. Een ontevreden ook, maar harder.
+De klant betaalt ons salaris. En af en toe de factuur.
+Wie de klant kent, weet wanneer hij op vakantie is.
+Een klant met haast had vorige maand moeten bellen.
+De klant wil het goedkoop, snel en goed. Kies er nul.
+Luisteren naar de klant is gratis. Doen wat hij zegt niet.
+Een vaste klant is een nieuwe klant die bleef.
+De klant weet precies wat hij wil. Zodra hij het ziet.
+Wie de klant verrast, moet het wel uitleggen.
+Een goede klant betaalt op tijd. Een hele goede klaagt eerst.
+De klant staat centraal. Wij staan eromheen te kijken.
+Elke klant is uniek. Ze willen alleen allemaal korting.
+Een klant die niets vraagt, is al weg.
+De klant is koning. Wij zijn de hofhouding met een helpdesk.
+[OMZET]
+Omzet is ijdelheid. Winst is ook leuk.
+De omzet stijgt. De kosten waren er eerder.
+Wie omzet wil, moet eerst iets verkopen.
+Een goed kwartaal maakt nog geen zomer.
+Omzet praat. Winst fluistert.
+De pijplijn zit vol. Er komt alleen niets uit.
+Wie het target haalt, krijgt een hoger target.
+Omzet is een mening. Geld op de bank is een feit.
+Een offerte is hoop met een logo.
+De forecast klopt altijd. Achteraf.
+Groei is mooi. Vraag maar aan de broekriem.
+Wie korting geeft, verkoopt meer voor minder.
+Omzet verzacht alle zorgen. Behalve die van de boekhouder.
+De beste deal is die van volgende maand.
+Geld maakt niet gelukkig. Maar het vergadert wel prettiger.
+[KLACHT]
+Een klacht is gratis advies met een boze toon.
+Wie niet klaagt, is al overgestapt.
+Een klacht is een cadeau. Alleen het bonnetje ontbreekt.
+Wij nemen uw klacht serieus. Daarom duurt het zo lang.
+Elke klacht is een kans. Wij hebben veel kansen.
+Sorry zeggen kost niets. Daarom doen we het per mail.
+Een klacht in hoofdletters lees je vanzelf hardop.
+Wie de klacht oplost, krijgt de volgende ook.
+Uw klacht is in behandeling. Zij is niet alleen.
+Een goede klacht begint met: ik klaag nooit, maar.
+Geen nieuws is goed nieuws. Of een kapotte inbox.
+De klant klaagt niet over de prijs. Hij klaagt erbij.
+Een klacht verdwijnt niet door hem door te sturen.
+Wie snel sorry zegt, hoeft minder uit te leggen.
+Achter elke klacht zit een mens. Meestal in de wacht.
+[VERGADEREN]
+Deze vergadering had een mail kunnen zijn.
+Wie te laat komt, mist alleen het wachten.
+Een agenda is een lijst van dingen die uitlopen.
+De rondvraag duurt het langst als niemand iets heeft.
+We komen erop terug. Dat is een belofte en een dreigement.
+Wie het actiepunt wil, moet oogcontact maken.
+Een korte vergadering is een lange zonder stoelen.
+De beste besluiten vallen bij de koffieautomaat.
+Je staat nog op mute. Laat maar zo.
+Een vooroverleg is een vergadering over de vergadering.
+Wie notuleert, vergadert twee keer.
+Zullen we dit even parkeren? De garage is vol.
+Een vergadering zonder besluit heet een kennismaking.
+Even kort: de twee langste woorden op kantoor.
+Wie de vergadering plant, heeft zelf altijd tijd.
+[DANK JE WEL]
+Dank je wel. Zonder jou was het ook gelukt, maar veel later.
+Bedankt voor je hulp. Zelf had ik het nooit zo snel verpest.
+Dank je wel dat je bleef. De rest was al naar huis.
+Bedankt voor het meedenken. Jij dacht, ik deed mee.
+Dank voor je geduld. Ik heb er nog meer van nodig.
+Bedankt dat je het oppakte. Ik had het laten liggen.
+Dank je wel. Dit zeg ik niet vaak, dus bewaar het goed.
+Bedankt voor de koffie. En voor de rest van het project.
+Dank je. Jij maakt van een maandag bijna een vrijdag.
+Bedankt voor je eerlijkheid. Volgende keer mag het iets zachter.
+Dank dat je mijn mail las. Helemaal tot het eind.
+Bedankt. Zonder jou hadden we nu nog vergaderd.
+Dank je wel voor alles wat niet in je functieomschrijving staat.
+Bedankt dat je nee zei. Iemand moest het doen.
+Dank je wel. De taart volgt zodra het budget rond is.
+[VOOR DE COLLEGA'S]
+Jij bent de reden dat ik op maandag toch kom.
+Een collega als jij staat niet in de vacature.
+Met jou is zelfs de kwartaalafsluiting gezellig.
+Jij weet waar alles staat. Blijf alsjeblieft.
+Fijn dat jij er bent. Anders moest ik het zelf weten.
+Jij bent mijn favoriete collega. Niet doorvertellen.
+Zonder jou was zelfs de koffie hier niet te drinken.
+Jij lacht om mijn grappen. Dat is ook werk.
+Als jij vrij bent, merken we pas wat je doet.
+Jij snapt de printer. Dat is een gave.
+Naast jou zitten is de beste arbeidsvoorwaarde.
+Jij zegt wat iedereen denkt. Dank daarvoor.
+Met jou erbij duurt de vergadering korter. Of leuker.
+Jij bent de handleiding die niemand geschreven heeft.
+Collega's komen en gaan. Jij mag blijven.
+[VOOR DE LEIDINGGEVENDE]
+Voor een baas valt het met jou reuze mee.
+Jij geeft richting. Wij doen alsof we die al hadden.
+Bedankt dat je deur open staat. En dat je er soms ook bent.
+Een goede baas zie je niet. Jou zien we gelukkig wel.
+Jij houdt het overzicht. Wij de moed erin.
+Onder jouw leiding durven wij fouten te maken. Kijk maar.
+Je bent de beste leidinggevende die ik dit jaar heb gehad.
+Jij vangt de klappen op. Wij horen alleen de echo.
+Dank voor je vertrouwen. We maken er graag gebruik van.
+Jij zegt ja tegen ons en nee tegen de rest. Zo hoort het.
+Met jou aan het roer is het in elk geval nooit saai.
+Je luistert echt. Dat zijn we hier niet gewend.
+Jij leidt, wij volgen. Meestal dezelfde kant op.
+Voor jou werken we graag door. Tot vijf uur.
+Een leider als jij verdient een team als wij. Sterkte.
+[AFSCHEID]
+Je gaat weg. Wie weet nu waar alles staat?
+Afscheid nemen is een beetje overdragen.
+We gaan je missen. Vooral op maandag.
+Het ga je goed. Het wachtwoord nemen we over.
+Jij gaat, je mok blijft. Zo hoort het.
+Een goede collega vertrekt nooit helemaal. Kijk maar in de map.
+Bedankt voor alles. De rest zoeken we zelf wel uit.
+Met pensioen: eindelijk tijd voor je mail.
+Je nieuwe collega's boffen. Zeg dat maar niet tegen de oude.
+Je laat een gat achter. En drie open tickets.
+Tot ziens. De deur staat open, je pasje werkt niet meer.
+Wie weggaat, krijgt gelijk. Achteraf.
+Een afscheidsborrel is een vergadering waar iedereen komt.
+Ga maar. Wij redden het wel, zeggen we dapper.
+Het wordt hier stiller. En eerlijk gezegd ook netter.
+[LEIDERSCHAP]
+Wie leiding geeft, krijgt zelden iets terug.
+Een visie zonder actie is een screensaver.
+Ik motiveer mijn team elke dag. Ze komen toch weer.
+Wie besluit, heeft vijanden. Wie niet besluit, heeft overleg.
+De top is smal. Daarom vergaderen we in de kelder.
+Ik heb het volste vertrouwen in je. Stuur wel even een update.
+Een goede baas weet wanneer hij moet zwijgen. Ik oefen nog.
+Wie de cultuur wil veranderen, begint bij de koffie.
+Mijn managementstijl is situationeel. Het hangt van mijn humeur af.
+Verantwoordelijkheid kun je delen. De schuld niet.
+Een leider denkt in generaties. De rest in kwartalen.
+Ik delegeer alles. Behalve de eer.
+Wie boven staat, moet omlaag kunnen kijken zonder te duizelen.
+Een reorganisatie is stoelendans met een adviesbureau.
+Ik zeg altijd wat ik denk. Ik denk er alleen niet altijd bij na.
+Wie nooit op kantoor is, kan ook niets fout doen.
+Een goede leider stelt vragen. Een slimme wacht niet op het antwoord.
+Inspireren is makkelijk. Het is de dinsdag erna die telt.
+Ik ben altijd bereikbaar. Je moet alleen weten waar.
+Wie de koers bepaalt, mag ook het anker uitgooien.
+[MARKETING]
+Een doelgroep is een groep die nog van niets weet.
+Ons merk staat voor kwaliteit. Verder staat het vooral stil.
+Wie het hardst roept, heeft de kleinste lettertjes.
+Een goed idee herken je aan het aantal mensen dat het bedacht heeft.
+De klantbeleving begint in de wachtrij.
+Wij zijn klantgericht. De klant staat in ons vizier.
+Een actie zonder einddatum heet een prijs.
+Het beste product wint. Na het best verkochte.
+Onze website heeft één bezoeker. Hij is trouw.
+Wie een niche kiest, kent al zijn klanten bij naam.
+Een brochure is een website die je kunt weggooien.
+Wij maken het verschil. Het is alleen niet te zien.
+Nieuw en verbeterd: het was dus niet goed.
+Een hashtag is een schreeuw om gevonden te worden.
+De marktleider volgen is ook een strategie. Een goedkope.
+Wie alles gratis weggeeft, heeft veel volgers en weinig klanten.
+Een merkverhaal begint altijd in een schuur.
+Wij denken buiten de doos. De doos was op.
+Reclame werkt. Vraag maar aan wie het betaalt.
+Een goed product heeft geen uitleg nodig. Wel een handleiding.
+[TEAMBUILDING]
+Wij zijn een hecht team. Niemand durft weg.
+Een teamdag begint met naambordjes en eindigt met bijnamen.
+Wie het vuilnis buiten zet, hoort erbij.
+Samen de schouders eronder. Ieder onder een andere kant.
+Een goed team lacht om dezelfde dingen. Meestal om de planning.
+Wij delen kennis. Het wachtwoord blijft geheim.
+Wie nieuw is, krijgt de slechtste stoel en de beste vragen.
+Een vertrouwensoefening werkt het best met een zachte vloer.
+Samenwerken is geven en nemen. Vooral elkaars pennen.
+Het team is compleet. Er is alleen altijd iemand vrij.
+Wij zijn op elkaar ingespeeld. We zeggen tegelijk niets.
+Een lunchwandeling is vergaderen met frisse tegenzin.
+Wie de borrel organiseert, mag ook opruimen.
+Onze teamwaarden passen op een mok. De mok is zoek.
+Een goede collega dekt je in. Een hele goede dekt ook de tafel.
+Wij vieren elk succes. Het zijn rustige feestjes.
+Wie alleen werkt, is sneller. Wie samenwerkt, heeft een excuus.
+Een groepsfoto bewijst dat iedereen er één keer was.
+Samen sterk, samen zwak, samen om half vijf naar huis.
+Het teamgevoel groeit met elke gedeelde deadline.
+[KLANT]
+De klant komt eerst. Daarom is hij er al als wij beginnen.
+Een klant zonder vraag heeft een probleem zonder leverancier.
+Wie de klant tevreden houdt, houdt zichzelf bezig.
+De klant wil maatwerk voor de prijs van confectie.
+Een lastige klant is een trouwe klant met een mening.
+De klant belt nooit op een goed moment. Dat bestaat ook niet.
+Wie de klant laat uitpraten, hoeft minder te verkopen.
+Een klant die bedankt, wil meestal nog iets.
+De klant heeft haast. Het budget heeft de tijd.
+Elke klant is belangrijk. Sommige zijn het vaker.
+Een nieuwe klant is duurder dan een oude. Zeg dat tegen de oude.
+De klant weet het beter. Hij heeft het gegoogeld.
+Wie de klant kent, schrikt nergens meer van.
+Een klant vergeet de prijs. Maar nooit de wachtmuziek.
+De klant betaalt voor het resultaat. En klaagt over de uren.
+Zonder klanten was het hier een stuk rustiger. En korter.
+Een goede klant zegt wat hij wil. Een geweldige weet het ook.
+De klant is nooit weg. Hij is alleen even bij de concurrent.
+[OMZET]
+Omzet is wat je verdient voordat je schrikt.
+Wie de cijfers mooier maakt, moet ze ook onthouden.
+Een goed jaar is een slecht jaar met een andere grafiek.
+De eerste euro is de moeilijkste. De laatste ook.
+Wie alleen op prijs verkoopt, verkoopt zijn marge.
+Een begroting is een wens met decimalen.
+Omzet zonder marge is hard werken voor de gezelligheid.
+De kassa rinkelt. Het is de telefoon van de bank.
+Wie groeit, heeft meer kosten. Wie krimpt ook.
+Een factuur is een vriendelijke brief met een einddatum.
+Het target is heilig. De weg ernaartoe wat minder.
+Winst is omzet die mocht blijven.
+Wie zijn uurtarief verlaagt, werkt langer voor hetzelfde.
+Een bonus is een bedankje dat belast wordt.
+De prognose is positief. De werkelijkheid denkt er nog over na.
+Geld moet rollen. Het liefst onze kant op.
+Een order is pas een order als de inkoper het ook weet.
+Wie de omzet verdubbelt, verdubbelt ook de vergaderingen.
+[KLACHT]
+Een klacht is een compliment dat verkeerd is uitgevallen.
+Wij waarderen uw klacht. Graag een cijfer van één tot tien.
+Wie een klacht goed afhandelt, krijgt een fan met een litteken.
+Een klacht op vrijdagmiddag wacht tot maandag. De klant niet.
+Uw klacht is belangrijk voor ons. U bent nummer zeventien.
+Een klager wil gelijk. Geef hem gehoor.
+De snelste oplossing voor een klacht is luisteren.
+Wie klachten telt, heeft in elk geval een systeem.
+Een standaardantwoord maakt van één klacht twee.
+De klant heeft niet altijd gelijk. Wel altijd een punt.
+Een klacht zonder oplossing is een recensie in wording.
+Wie de schuld zoekt, vindt een afdeling.
+Excuses werken het best zonder het woord maar.
+Een terugkerende klacht heet een proces.
+Wij leren van klachten. We zijn inmiddels hoogopgeleid.
+Een boze klant wordt rustig van een naam en een tijdstip.
+Wie zijn klachten kent, kent zijn bedrijf.
+De beste klachtenafdeling heeft niets te doen.
+[VERGADEREN]
+Wie het langst praat, heeft het minst voorbereid.
+Een overleg van een uur duurt een uur. Ook als het klaar is.
+Zijn er nog vragen? Nee, alleen meningen.
+Wie de stukken leest, vergadert alleen.
+Een hybride vergadering is twee slechte vergaderingen tegelijk.
+Ik sluit me aan bij de vorige spreker. Wie was dat ook alweer?
+De actielijst groeit sneller dan de acties.
+Een vergadering begint op tijd als niemand er is.
+Wie ja knikt, heeft het punt gemist of gekregen.
+Even een rondje maken duurt altijd een vierkant.
+Een goede voorzitter kijkt vaker op de klok dan in de zaal.
+De belangrijkste beslissing: wie haalt de koffie?
+Wie de beamer aansluit, verliest tien minuten en zijn waardigheid.
+Een besluit nemen kan altijd nog. Volgende week bijvoorbeeld.
+Vergaderen is samen nadenken over wie het gaat doen.
+Het deel na de pauze heet de herhaling.
+Wie een vergadering afzegt, is de held van de dag.
+Een agendapunt zonder eigenaar komt altijd terug.
+[DANK JE WEL]
+Dank je wel. Je hebt meer gedaan dan je denkt. En dan ik dacht.
+Bedankt dat je er was toen de printer vastliep.
+Dank je voor het invallen. En voor het niet doorvertellen.
+Bedankt voor je goede idee. Het is nu van ons allemaal.
+Dank je wel dat je vroeg hoe het ging. En bleef luisteren.
+Bedankt voor het overnemen. Ik neem het nooit meer terug.
+Dank je. Zonder jou had ik het ook gered. Maar niet gehaald.
+Bedankt voor het nalezen. Je hebt me gered van mezelf.
+Dank je wel voor je rust. Ik had de paniek al geregeld.
+Bedankt dat je de deadline haalde. En mij erbij.
+Dank je voor je hulp. Je staat bovenaan de taartlijst.
+Bedankt voor het luisteren. Ik weet dat het lang was.
+Dank je wel. Jij doet wat anderen in de vergadering beloven.
+Bedankt dat je het voor de derde keer uitlegde.
+Dank je voor je tijd. Ik weet dat je die niet had.
+Bedankt voor de lach. Het was een lange dinsdag.
+Dank je wel. Gewoon. Omdat het te weinig gezegd wordt.
+[VOOR DE COLLEGA'S]
+Jij maakt het werk lichter. En de lunch langer.
+Als jij binnenkomt, begint de dag pas.
+Jij weet altijd raad. En anders weet je iemand.
+Een dag zonder jou is een dag met meer mail.
+Jij hebt overal een oplossing voor. Of een grap.
+Met jou kan ik zwijgen in een vergadering. Dat is vriendschap.
+Jij onthoudt mijn verjaardag. Ik de jouwe nu ook.
+Zonder jou was dit gewoon een baan.
+Jij bent de enige die mijn mappenstructuur snapt.
+Als het druk is, word jij rustig. Ik word jij niet.
+Jij deelt je kennis en je drop. Vooral dat laatste telt.
+Met jou is zelfs de maandafsluiting een feestje.
+Jij ziet wat er moet gebeuren. En doet het ook nog.
+Fijn dat je altijd even vraagt of ik ook koffie wil.
+Jij bent er altijd. Ook als je er niet hoeft te zijn.
+Een collega zoals jij is het halve werk. De goede helft.
+Jij maakt van collega's een team. En van maandag een dag.
+[VOOR DE LEIDINGGEVENDE]
+Jij vertrouwt ons. Wij proberen het ook.
+Bij jou durven we te zeggen dat het niet af is.
+Jij houdt de directie bij ons weg. Daar zijn we stil dankbaar voor.
+Een baas die koffie haalt, daar loop je harder voor.
+Jij weet wat we doen. En vraagt er toch naar.
+Je geeft ons de ruimte. We zijn er nog niet uit.
+Jij zegt eerlijk wat je vindt. Meestal op het goede moment.
+Dankzij jou weten we waar we heen gaan. Ongeveer.
+Jij blijft kalm als het stormt. Wij blijven dicht bij jou.
+Je hebt altijd tijd voor ons. Waar haal je die vandaan?
+Jij neemt de beslissing. Wij nemen de taart.
+Een goede baas onthoudt namen. Jij ook die van de kinderen.
+Jij ziet wat goed gaat. Dat is zeldzamer dan je denkt.
+Bij jou is een fout een les. Bij anderen een agendapunt.
+Jij staat voor ons. En af en toe in de weg, maar dat hoort erbij.
+Je vraagt nooit meer dan je zelf geeft. Je geeft alleen veel.
+Voor een leidinggevende ben je verrassend goed gezelschap.
+[AFSCHEID]
+Je neemt afscheid. Wij nemen je taken.
+Het bureau is leeg. De herinneringen staan in de gedeelde map.
+Ga je echt? Wie lacht er dan om mijn grappen?
+Je begon als collega en vertrekt als begrip.
+Vertrekken doe je met taart. Dat is de regel.
+We laten je gaan. Met tegenzin en een kaart.
+Je hebt hier veel achtergelaten. Vooral in de koelkast.
+Een nieuwe baan: nieuwe collega's, dezelfde printerproblemen.
+Je was hier langer dan het meubilair.
+Het ga je goed. Valt het tegen, dan doen wij verbaasd.
+Je gaat met pensioen. De wekker ook.
+Jouw stoel blijft nog even leeg. Uit respect en personeelstekort.
+Je inwerken kostte een maand. Je vervangen kost een jaar.
+Dag collega. Dag weten hoe het werkt.
+Je vertrekt met opgeheven hoofd en een volle doos.
+We zeggen geen vaarwel. We zeggen: je hebt ons nummer.
+Het was fijn met jou. Ook de dagen dat het niet zo leek.

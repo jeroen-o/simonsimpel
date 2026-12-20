@@ -13,8 +13,8 @@ for (let i = 0; gemengd.length < tegels.length; i++) lijsten.forEach((l) => l[i]
 const naam = (t) => t.charAt(0) + t.slice(1).toLowerCase();
 
 const URL_ = 'https://simonsimpel.nl/voorbeelden.html';
-const TITEL = `${tegels.length} voorbeeldtegeltjes over leiderschap, marketing en teambuilding | Simon Simpel`;
-const BESCHRIJVING = `${tegels.length} tegeltjeswijsheden van Simon Simpel over leiderschap, marketing en teambuilding. Deel er een met één tik of pas hem aan in de tegelmaker.`;
+const TITEL = `${tegels.length} voorbeeldtegeltjes voor op het werk | Simon Simpel`;
+const BESCHRIJVING = `${tegels.length} tegeltjeswijsheden van Simon Simpel over ${Object.keys(perThema).length} thema's, van leiderschap en klanten tot dank je wel en afscheid. Deel er een met één tik of pas hem aan in de tegelmaker.`;
 
 const css = `
   /* VOORBEELDEN */
@@ -56,12 +56,12 @@ const css = `
   }
 `;
 
-const kaart = (t) => `      <li class="vb" data-thema="${t.thema}">
+const kaart = (t) => `      <li class="vb" data-thema="${esc(t.thema)}">
         <span class="vb-thema">${naam(t.thema)}</span>
         <blockquote><a href="voorbeelden/${t.slug}.html">&ldquo;${esc(t.spreuk)}&rdquo;</a></blockquote>
         <div class="vb-acties">
           <button type="button" data-delen data-pad="voorbeelden/${t.slug}" data-spreuk="${esc(t.spreuk)}" aria-label="Deel dit tegeltje: ${esc(t.spreuk)}">${DEELICOON} Delen</button>
-          <a href="tegelmaker.html?spreuk=${encodeURIComponent(t.spreuk)}&amp;thema=${t.thema}" aria-label="Pas dit tegeltje aan: ${esc(t.spreuk)}">Pas aan</a>
+          <a href="tegelmaker.html?spreuk=${encodeURIComponent(t.spreuk)}&amp;thema=${encodeURIComponent(t.thema)}" aria-label="Pas dit tegeltje aan: ${esc(t.spreuk)}">Pas aan</a>
         </div>
       </li>`;
 
@@ -74,7 +74,7 @@ const inhoud = `<header class="page-header">
 <main class="voorbeelden">
   <div class="filter" role="group" aria-label="Filter op thema">
     <button type="button" data-filter="" aria-pressed="true">Alles</button>
-${Object.keys(perThema).map((t) => `    <button type="button" data-filter="${t}" aria-pressed="false">${naam(t)}</button>`).join('\n')}
+${Object.keys(perThema).map((t) => `    <button type="button" data-filter="${esc(t)}" aria-pressed="false">${naam(t)}</button>`).join('\n')}
   </div>
   <p class="teller" id="teller" aria-live="polite">${tegels.length} tegeltjes</p>
   <ul class="vb-grid">
@@ -102,6 +102,8 @@ const filterScript = `<script>
       teller.textContent = n + ' tegeltjes';
     });
   });
+  var gekozen = (new URLSearchParams(location.search).get('thema') || '').toUpperCase();
+  knoppen.forEach(function (k) { if (gekozen && k.getAttribute('data-filter') === gekozen) k.click(); });
 })();
 </script>
 <script src="delen.js" defer></script>
