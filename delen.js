@@ -17,7 +17,7 @@
     '.delen-lijst a,.delen-lijst button{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 12px;border-radius:12px;border:1.5px solid #1c3a6e;background:#fff;color:#14284e;font:600 15px Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center}' +
     '.delen-lijst a:hover,.delen-lijst button:hover{background:#1c3a6e;color:#faf6ec}' +
     '.delen-lijst .delen-breed{grid-column:1/-1;background:#1c3a6e;color:#faf6ec}' +
-    '.delen-tip{font-size:13px;color:#5a5a5a;margin:14px 0 0}' +
+    '.delen-tip{font-size:13px;color:#5a5a5a;margin:14px 0 0}.delen-tip a{color:#1c3a6e;font-weight:600}' +
     '.delen-status{font-size:13px;color:#1c3a6e;font-weight:600;min-height:18px;margin:8px 0 0}';
   var stijl = document.createElement('style');
   stijl.textContent = css;
@@ -42,7 +42,7 @@
         '<button type="button" data-k="kopieer">Kopieer link</button>' +
         '<a data-k="download" download>Download afbeelding</a>' +
       '</div>' +
-      '<p class="delen-tip">Instagram heeft geen deellink: download de afbeelding en plaats hem in de app, of gebruik op je telefoon de bovenste knop.</p>' +
+      '<p class="delen-tip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram heeft geen deellink: download de afbeelding en plaats hem in de app, of gebruik op je telefoon de bovenste knop. Tag <a href="https://www.instagram.com/simonsimpel2000/" target="_blank" rel="noopener">@simonsimpel2000</a>, dan ziet Simon het ook.</p>' +
       '<p class="delen-status" role="status"></p>' +
     '</div>';
   document.body.appendChild(dialog);
