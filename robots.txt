@@ -1,0 +1,27 @@
+# SimonSimpel.nl: alles mag gelezen worden, ook door AI-zoekmachines.
+User-agent: *
+Allow: /
+Disallow: /bedankt.html
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://simonsimpel.nl/sitemap.xml
