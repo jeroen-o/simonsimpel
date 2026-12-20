@@ -14,6 +14,7 @@
 <meta property="og:title" content="Tegelmaker — Maak je eigen tegeltje | Simon Simpel">
 <meta property="og:description" content="Tik je spreuk, kies een formaat, download. Klaar voor LinkedIn, Facebook of Instagram. Geen account, geen watermerk, geen poespas.">
 <meta property="og:image" content="https://simonsimpel.nl/og-image.png">
+<meta property="og:image:alt" content="Tegeltje van Simon Simpel: Een goed idee past altijd op een tegeltje.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="nl_NL">
@@ -481,7 +482,21 @@
     transition: all 0.3s; z-index: 100;
   }
   #status.show { transform: translateY(0); opacity: 1; }
+  /* Mobiel: geen overloop, geen iOS-zoom op velden, ruime tikdoelen */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  h1, h2 { overflow-wrap: break-word; }
+  @media (max-width: 720px) {
+    input:not([type="radio"]):not([type="checkbox"]), select, textarea { font-size: 16px !important; }
+    .footer-col li { margin-bottom: 0; }
+    .footer-col a { display: inline-block; padding: 12px 0; }
+    .social-btn { min-width: 44px; min-height: 44px; }
+    .brand { min-height: 44px; }
+  }
+  @media (max-width: 360px) {
+    .page-header h1 { font-size: 34px; }
+  }
 </style>
+<noscript><style>.reveal, .fade-up { opacity: 1 !important; transform: none !important; animation: none !important; }</style></noscript>
 </head>
 <body>
 
