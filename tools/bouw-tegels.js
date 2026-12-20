@@ -117,7 +117,7 @@ ${JSON.stringify(ld, null, 2)}
   </section>
 </main>
 <footer>
-  <a href="../index.html">SimonSimpel.nl</a> ✦ <a href="../tegelmaker.html">Tegelmaker</a> ✦ <a href="../privacy.html">Privacy</a>
+  <a href="../index.html">SimonSimpel.nl</a> ✦ <a href="../tegelmaker.html">Tegelmaker</a> ✦ <a href="../voorbeelden.html">Voorbeeldtegeltjes</a> ✦ <a href="../privacy.html">Privacy</a>
 </footer>
 <script src="../delen.js" defer></script>
 </body>
@@ -163,7 +163,7 @@ index = index.replace(ldm[1], () => JSON.stringify(ld, null, 2));
 fs.writeFileSync(path.join(root, 'index.html'), index);
 
 // ---------- 3. Sitemap ----------
-const vast = [['', 'weekly', '1.0'], ['tegelmaker.html', 'monthly', '0.8'], ['contact.html', 'yearly', '0.5'], ['privacy.html', 'yearly', '0.3']];
+const vast = [['', 'weekly', '1.0'], ['tegelmaker.html', 'monthly', '0.8'], ['voorbeelden.html', 'monthly', '0.7'], ['contact.html', 'yearly', '0.5'], ['privacy.html', 'yearly', '0.3']];
 const oudeSitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const oudeDatum = (loc) => (oudeSitemap.match(new RegExp(`<loc>${loc.replace(/[.]/g, '\\.')}</loc><lastmod>([^<]+)`)) || [])[1];
 const regels = [

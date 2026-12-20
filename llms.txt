@@ -8,6 +8,7 @@ Taal: Nederlands. Thema's: leiderschap, marketing, teambuilding. Elk tegeltje he
 
 - [Home](https://simonsimpel.nl/): recente tegeltjes, wie Simon Simpel is, de thema's, veelgestelde vragen en inschrijven op de vrijdagmail.
 - [Tegelmaker](https://simonsimpel.nl/tegelmaker.html): gratis tool om een eigen spreuk als tegeltje te downloaden (PNG of SVG) voor LinkedIn, Facebook of Instagram. Geen account, geen watermerk.
+- [Voorbeeldtegeltjes](https://simonsimpel.nl/voorbeelden.html): 200 tegeltjeswijsheden over leiderschap, marketing en teambuilding, te filteren op thema en over te nemen in de tegelmaker.
 - [Contact](https://simonsimpel.nl/contact.html): contactformulier.
 - [Privacyverklaring](https://simonsimpel.nl/privacy.html): wat er met je e-mailadres gebeurt.
 

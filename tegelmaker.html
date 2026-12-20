@@ -711,6 +711,7 @@
         <li><a href="index.html#over">Over Simon</a></li>
         <li><a href="index.html#thema">Thema's</a></li>
         <li><a href="tegelmaker.html">Tegelmaker</a></li>
+        <li><a href="voorbeelden.html">Voorbeeldtegeltjes</a></li>
         <li><a href="index.html#nieuwsbrief">Nieuwsbrief</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
@@ -1043,6 +1044,17 @@ function downloadPNG() {
   img.src = dataURL;
 }
 
+// Voorbeeldtegeltje overnemen uit de link (?spreuk=...&thema=...)
+(function () {
+  var p = new URLSearchParams(location.search);
+  var spreuk = p.get('spreuk');
+  if (!spreuk) return;
+  document.getElementById('quote').value = spreuk.slice(0, 200);
+  document.getElementById('number').value = '';
+  var thema = document.getElementById('theme');
+  var t = (p.get('thema') || '').toUpperCase();
+  if ([].some.call(thema.options, function (o) { return o.value === t; })) thema.value = t;
+})();
 render();
 
 // Mobile menu toggle
