@@ -1,0 +1,113 @@
+# Carreaux en français : un par ligne sous son thème. Même ordre que l'anglais et l'allemand.
+# Reconstruire avec : node tools/bouw-talen.js
+[Leadership]
+Qui a perdu son chemin appelle ça une vision.
+Ma porte est toujours ouverte. Je ne suis juste jamais là.
+Je suis derrière mon équipe. C'est plus sûr.
+Reporter une décision, c'est aussi décider. Mais plus tard.
+J'écoute tout le monde. Ensuite, on fait à ma façon.
+Un feedback est un cadeau. Ni repris ni échangé.
+Un leader que personne ne suit se promène, tout simplement.
+Fixer des priorités, c'est choisir. Nous choisissons tout.
+Une mission sans budget est un vœu avec un logo.
+Une crise est une opportunité qui tombe mal.
+[Marketing]
+Notre cible, c'est tout le monde. Ça évite les études.
+Le contenu est roi. Le roi n'a simplement pas de budget.
+Nous sommes uniques. Comme nos concurrents.
+Un nouveau logo règle tout. Sauf le problème.
+La visibilité, c'est bien. Le chiffre d'affaires, c'est mieux.
+Qui teste tout ne lance rien.
+Le premium, c'est pareil, avec un ruban.
+Les données ne mentent pas. Le tableau de bord, un peu.
+Notre avantage unique est un secret. Même pour nous.
+[Esprit d'équipe]
+L'union fait la force. Surtout devant la machine à café.
+Nous sommes une grande famille. Donc on ne parle pas d'argent.
+Rira bien qui avait coupé son micro.
+En brainstorming, il n'y a pas de mauvaises idées. Il y en a juste beaucoup.
+Une équipe est aussi forte que son wifi le plus faible.
+Tout le monde est à bord. Personne ne rame.
+Nous fêtons nos succès. Dès qu'on en trouve un.
+Nous sommes autonomes. Personne ne sait vers où.
+Plus forts ensemble. Productifs séparément.
+[Clients]
+Le client a toujours raison. Sauf quand il appelle.
+Le client veut du bon, du rapide et du pas cher. Choisissez zéro.
+Le client sait exactement ce qu'il veut. Dès qu'il le voit.
+Chaque client est unique. Ils veulent juste tous une remise.
+Un client qui ne demande rien est déjà parti.
+Le client sait mieux. Il a cherché sur Google.
+Le client oublie le prix. Jamais la musique d'attente.
+Chaque client est important. Certains plus souvent.
+Le client est roi. C'est pourquoi on le fait attendre dans le hall.
+[Chiffre d'affaires]
+Le chiffre d'affaires, c'est de la vanité. Le bénéfice, c'est bien aussi.
+Le chiffre d'affaires monte. Les coûts étaient là avant.
+Qui atteint son objectif reçoit un objectif plus élevé.
+Un devis, c'est de l'espoir avec un logo.
+Les prévisions sont toujours justes. Après coup.
+Le pipeline est plein. Seulement, rien n'en sort.
+Un budget est un vœu avec des décimales.
+Le bénéfice, c'est du chiffre d'affaires qui a pu rester.
+L'argent doit circuler. De préférence dans notre sens.
+[Réclamations]
+Une réclamation est un conseil gratuit sur un ton fâché.
+Qui ne se plaint pas est déjà parti ailleurs.
+Nous prenons votre réclamation au sérieux. D'où le délai.
+Chaque réclamation est une chance. Nous avons beaucoup de chances.
+Une réclamation en majuscules se lit toute seule à voix haute.
+Votre réclamation compte pour nous. Vous êtes le numéro dix-sept.
+Une réponse type transforme une réclamation en deux.
+Les excuses marchent mieux sans le mot mais.
+Le meilleur service réclamations n'a rien à faire.
+[Réunions]
+Cette réunion aurait pu être un e-mail.
+Qui arrive en retard ne rate que l'attente.
+Un ordre du jour est une liste de choses qui débordent.
+Ton micro est encore coupé. Laisse-le comme ça.
+Une pré-réunion est une réunion sur la réunion.
+Des questions ? Non, seulement des avis.
+La liste d'actions grandit plus vite que les actions.
+Une réunion, c'est réfléchir ensemble à qui va le faire.
+Qui annule une réunion est le héros du jour.
+[Merci]
+Merci. Sans toi, on y serait arrivés aussi, mais bien plus tard.
+Merci d'avoir réfléchi avec moi. Tu as réfléchi, j'ai suivi.
+Merci pour ta patience. Il m'en faudra encore.
+Merci. Je ne le dis pas souvent, alors garde-le précieusement.
+Merci pour le café. Et pour le reste du projet.
+Merci. Avec toi, un lundi ressemble presque à un vendredi.
+Merci pour tout ce qui n'est pas dans ta fiche de poste.
+Merci pour la relecture. Tu m'as sauvé de moi-même.
+Merci. Tout simplement. Parce qu'on ne le dit pas assez.
+[Pour les collègues]
+Tu es la raison pour laquelle je viens quand même le lundi.
+Un collègue comme toi, ça ne figure dans aucune annonce.
+Tu sais où tout se trouve. Reste, s'il te plaît.
+Tu es mon collègue préféré. Ne le répète pas.
+Tu ris à mes blagues. Ça aussi, c'est du travail.
+Tu comprends l'imprimante. C'est un don.
+Tu es le mode d'emploi que personne n'a écrit.
+Sans toi, ce ne serait qu'un travail.
+Une journée sans toi, c'est une journée avec plus d'e-mails.
+[Pour le manager]
+Pour un chef, tu es franchement pas mal.
+Tu donnes le cap. Nous faisons comme si nous l'avions déjà.
+Tu es le meilleur manager que j'aie eu cette année.
+Merci pour ta confiance. Nous en profitons volontiers.
+Tu écoutes vraiment. On n'a pas l'habitude ici.
+Tu diriges, nous suivons. En général dans la même direction.
+Pour toi, on continue volontiers. Jusqu'à dix-sept heures.
+Tu prends la décision. Nous prenons le gâteau.
+Tu nous fais confiance. Nous essayons aussi.
+[Départ]
+Tu pars. Qui sait maintenant où tout se trouve ?
+Tu vas nous manquer. Surtout le lundi.
+Tu pars, ta tasse reste. C'est la règle.
+Tu laisses un vide. Et trois tickets ouverts.
+Un pot de départ est une réunion où tout le monde vient.
+Tu pars à la retraite. Ton réveil aussi.
+Te former a pris un mois. Te remplacer prendra un an.
+Tu pars la tête haute et le carton plein.
+C'était bien avec toi. Même les jours où ça ne se voyait pas.

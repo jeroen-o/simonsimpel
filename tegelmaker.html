@@ -881,8 +881,8 @@ function tileComponent(tx, ty, size, opts) {
 
   const lineSpans = lines.map((line, i) => {
     let t = escape(line);
-    if (i === 0) t = '\u201C' + t;
-    if (i === lines.length - 1) t = t + '\u201D';
+    if (i === 0) t = ((opts.quotes && opts.quotes[0]) || '\u201C') + t;
+    if (i === lines.length - 1) t = t + ((opts.quotes && opts.quotes[1]) || '\u201D');
     return `<tspan x="${size/2}" dy="${i === 0 ? 0 : lineHeight}">${t}</tspan>`;
   }).join('');
 

@@ -48,6 +48,8 @@ const css = `
   }
   .vb-acties button { background: var(--tile-blue); color: var(--paper); }
   .vb-acties a:hover { background: var(--tile-blue); color: var(--paper); }
+  .vb-talen { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+  .vb-talen a { display: inline-block; padding: 12px 4px; color: var(--tile-blue); font-weight: 600; text-underline-offset: 3px; }
   .vb-slot { text-align: center; margin-top: 50px; color: var(--muted); }
   .vb-slot a { color: var(--tile-blue); font-weight: 600; text-underline-offset: 3px; }
   @media (max-width: 560px) {
@@ -72,6 +74,7 @@ const inhoud = `<header class="page-header">
 </header>
 
 <main class="voorbeelden">
+  <p class="vb-talen">Ook in het <a href="en/" hreflang="en" lang="en">English</a>, <a href="de/" hreflang="de" lang="de">Deutsch</a> en <a href="fr/" hreflang="fr" lang="fr">Français</a>.</p>
   <div class="filter" role="group" aria-label="Filter op thema">
     <button type="button" data-filter="" aria-pressed="true">Alles</button>
 ${Object.keys(perThema).map((t) => `    <button type="button" data-filter="${esc(t)}" aria-pressed="false">${naam(t)}</button>`).join('\n')}
@@ -127,6 +130,7 @@ vervang(/<meta property="og:description" content="[^"]*">/, `<meta property="og:
 vervang(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(TITEL)}">`);
 vervang(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(BESCHRIJVING)}">`);
 s = s.split('https://simonsimpel.nl/contact.html').join(URL_);
+vervang(/(<link rel="canonical" href="[^"]*">)/, `<link rel="canonical" href="${URL_}">\n<link rel="alternate" hreflang="nl" href="${URL_}">\n<link rel="alternate" hreflang="en" href="https://simonsimpel.nl/en/">\n<link rel="alternate" hreflang="de" href="https://simonsimpel.nl/de/">\n<link rel="alternate" hreflang="fr" href="https://simonsimpel.nl/fr/">`);
 s = s.split('<a href="contact.html" class="active">').join('<a href="contact.html">');
 vervang(/\n  \/\* Mobiel: geen overloop/, `${css}\n  /* Mobiel: geen overloop`);
 vervang(/<link rel="preload" href="fonts\//, `<script type="application/ld+json">\n${JSON.stringify(ld)}\n</script>\n\n<link rel="preload" href="fonts/`);
