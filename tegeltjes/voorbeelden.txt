@@ -1,0 +1,204 @@
+# Voorbeeldtegeltjes: één per regel, onder het thema. Daarna: node tools/bouw-voorbeelden.js
+[LEIDERSCHAP]
+Wie de weg kwijt is, noemt het een visie.
+Mijn deur staat altijd open. Ik ben er alleen nooit.
+Een goede leider delegeert. Een geweldige weet ook nog aan wie.
+Ik sta achter mijn team. Daar is het veiliger.
+Vertrouwen is goed. Een cc naar de directie is beter.
+Wie het overzicht heeft, heeft de details niet gelezen.
+Leidinggeven is vooruitkijken. Vooral naar de vakantie.
+Ik geef geen opdrachten. Ik deel verwachtingen met een deadline.
+Wie bovenaan staat, ziet vooral kruinen.
+Een besluit uitstellen is ook een besluit. Alleen later.
+Ik luister naar iedereen. Daarna doen we het op mijn manier.
+Feedback is een cadeau. Ruilen kan niet.
+Wie nooit twijfelt, heeft de cijfers niet gezien.
+Een stip op de horizon schuift mee als je loopt.
+Het goede voorbeeld geven is makkelijk. Volhouden is voor het team.
+Ik heb geen lievelingetjes. Vraag maar aan Petra.
+Wie de lat hoog legt, loopt er zelf makkelijk onderdoor.
+Strategie is weten wat je niet doet. Wij weten heel veel niet.
+Een leider zonder volgers is gewoon aan het wandelen.
+Ik stuur op vertrouwen. En op het dashboard.
+Wie verantwoordelijkheid neemt, krijgt er meestal nog wat bij.
+Goed nieuws breng ik zelf. Voor de rest hebben we HR.
+Een open cultuur begint met een dichte agenda.
+Wie altijd gelijk heeft, vergadert alleen.
+Koers houden is makkelijk als niemand het kompas checkt.
+Ik geef ruimte. Vooral aan mezelf.
+De kapitein verlaat als laatste het schip. Hij zat ook het verst van de uitgang.
+Loslaten is een kunst. Vasthouden noemen we micromanagement.
+Een goed plan overleeft de maandag niet.
+Wie de toon zet, hoeft niet zuiver te zingen.
+Ik vraag nooit iets wat ik zelf niet zou doen. Ik doe het alleen niet.
+Daadkracht is besluiten voordat de notulen er zijn.
+Wie boven de materie staat, heeft haar vaak niet gelezen.
+Mijn team mag fouten maken. Eén keer.
+Dienend leiderschap: ik haal de koffie, jullie de targets.
+Een helikopterview maakt vooral veel wind.
+Wie de kar trekt, ziet niet wie er afspringt.
+Complimenten zijn gratis. Daarom staan ze niet in de begroting.
+Ik ben geen baas. Ik ben een collega met een betere parkeerplek.
+Prioriteiten stellen is kiezen. Wij kiezen alles.
+Een leider kent zijn zwakke punten. Die werken op een andere afdeling.
+Wie voor de troepen uitloopt, hoort de grappen niet.
+Verandering begint bovenaan. En blijft daar meestal hangen.
+Ik weet niet alles. Maar ik weet wel wie de schuld krijgt.
+Wie rust uitstraalt, heeft de mail nog niet geopend.
+Het is eenzaam aan de top. De lift is ook vaak bezet.
+Een goede manager maakt zichzelf overbodig. Een slimme wacht daarmee.
+Charisma is zelfvertrouwen zonder bijlage.
+Ik beslis op gevoel. Het gevoel dat het vrijdag is.
+Wie durft te kiezen, krijgt een werkgroep.
+Transparantie is alles delen wat al gelekt is.
+Een missie zonder budget is een wens met een logo.
+Ik coach niet. Ik stel vragen tot je het zelf oplost.
+Wie mensen laat groeien, moet het plafond verhogen.
+Tegenspraak is welkom. Tot de lunch.
+De beste leiders zijn onzichtbaar. De mijne is op de golfbaan.
+Wie lef toont, staat volgende keer op de agenda.
+Ik heb een hekel aan hiërarchie. Geef dat maar door naar beneden.
+Een crisis is een kans met slechte timing.
+Wie zijn team kent, weet wie de taart meeneemt.
+Leiderschap is richting geven. Ook als je verdwaald bent.
+Ik neem geen overhaaste beslissingen. Ik neem ze gewoon niet.
+Wie het hardst werkt, krijgt de sleutel van het pand.
+Gezag komt te voet en gaat per mail.
+Een goede leider zegt sorry. Bij de eerstvolgende reorganisatie.
+Wie alles onder controle heeft, kijkt niet goed.
+Ik sta open voor verandering. Zolang het bij de anderen is.
+[MARKETING]
+Onze doelgroep is iedereen. Dat scheelt onderzoek.
+Een goed verhaal verkoopt zichzelf. De rest doen we met korting.
+Content is koning. De koning heeft alleen geen budget.
+Wie viraal wil gaan, moet eerst iets hebben.
+Authenticiteit is belangrijk. Daar hebben we een bureau voor.
+De klant is koning. Daarom laten we hem wachten in de hal.
+Een merk bouw je in jaren. En sloop je in één reactie.
+Wij verkopen geen producten. Ook geen oplossingen. Het is rustig.
+Onze conversie stijgt. We meten nu iets anders.
+Storytelling is liegen met een begin, midden en eind.
+Wie opvalt, wordt gezien. Wie te veel opvalt, wordt geblokkeerd.
+Een nieuw logo lost alles op. Behalve het probleem.
+We zijn uniek. Net als onze concurrenten.
+Bereik is leuk. Omzet is leuker.
+De funnel is lek, maar wel mooi vormgegeven.
+Een pay-off is een belofte van vier woorden die niemand nakomt.
+Wij luisteren naar de klant. Via cookies.
+Wie alles test, lanceert niets.
+Mond-tot-mondreclame is gratis. Daarom staat het niet in het plan.
+Een campagne zonder doel haalt altijd haar target.
+Onze nieuwsbrief wordt goed geopend. Door het spamfilter.
+Premium is hetzelfde, maar dan met een strikje.
+Wie de klant centraal zet, staat zelf in de weg.
+Likes betalen de huur niet. De stagiair ook niet.
+Een persona is een klant die nooit klaagt.
+Innovatie is het oude product met punt nul erachter.
+We doen aan inbound. We wachten dus.
+De eerste indruk telt. Daarom laadt onze website zo lang.
+Wie korting geeft, krijgt klanten die korting willen.
+Een influencer is een buurvrouw met bereik.
+Het is geen reclame, het is content. Het is wel reclame.
+Ons product verkoopt zichzelf. Het is alleen verlegen.
+Positionering is kiezen waar je niet goed in bent.
+Wie de markt volgt, loopt achter de markt aan.
+Een goede slogan past op een tegeltje. Een slechte op een vrachtwagen.
+We hebben geen klanten, we hebben fans. Drie.
+Data liegt niet. Het dashboard wel een beetje.
+Merkbeleving is koffie uit een kopje met ons logo.
+Gratis is de duurste prijs die je kunt vragen.
+Wie zegt dat hij eerlijk is, heeft een goede tekstschrijver.
+Een rebranding is verhuizen zonder de rommel op te ruimen.
+De klant weet niet wat hij wil. Wij gelukkig ook niet.
+Zichtbaarheid is alles. Vraag maar aan het hesje.
+Een goede lead belt terug. Een hele goede neemt op.
+Wij denken in kansen. De klant in facturen.
+Duurzaam is groen drukken op dik papier.
+Wie zijn prijs verdedigt, heeft hem verkeerd uitgelegd.
+SEO is hopen dat iemand het intypt.
+Een webinar is een vergadering met een inschrijfformulier.
+Het merk is van de klant. De factuur ook.
+Onze USP is geheim. Ook voor ons.
+Wie nee verkoopt, heeft altijd voorraad.
+Een klantreis begint met verdwalen op de website.
+Marketing zaait. Sales oogst en klaagt over het weer.
+Een A/B-test bewijst dat beide versies niet werken.
+Bescheidenheid siert. Maar het verkoopt slecht.
+Wij zijn marktleider. In onze eigen presentatie.
+Aandacht is schaars. Daarom duurt deze video twaalf minuten.
+Een tevreden klant vertelt het niemand. Daar hebben we reviews voor.
+Wie het simpel houdt, hoeft minder uit te leggen.
+Het budget is op. De creativiteit begint.
+Een beurs is netwerken met pijnlijke voeten.
+Onze doelgroep is jong. Onze website is uit 2009.
+Wie belooft wat hij levert, heeft geen marketingafdeling.
+Een nieuwsbrief zonder nieuws heet een brief.
+De concurrent kopieert ons. Eindelijk bereik.
+Goed is goed genoeg. Zet dat alleen niet op de verpakking.
+[TEAMBUILDING]
+Samen sta je sterk. Vooral bij het koffieapparaat.
+Er zit geen ik in team. Wel in vakantie.
+Wij zijn één familie. Daarom praten we niet over geld.
+Een heidag is vergaderen met wind.
+Vertrouwen bouw je op. Meestal na de borrel.
+Wie het laatst lacht, stond op mute.
+Samenwerken is wachten op elkaar met een glimlach.
+Een brainstorm kent geen slechte ideeën. Alleen heel veel.
+Het team is zo sterk als de zwakste wifi.
+Wij vieren successen. Zodra we er een vinden.
+Wie de taart meeneemt, heeft altijd gelijk.
+Een goede collega neemt je werk over. Een hele goede geeft het terug.
+Iedereen is aan boord. Niemand roeit.
+Een teamuitje is verplicht plezier met een groepsfoto.
+Wij spreken elkaar aan. In de groepsapp.
+Diversiteit is als iedereen iets anders bestelt.
+Wie als eerste de camera aanzet, verliest.
+Een stand-up duurt het langst als iedereen zit.
+Samen lunchen verbindt. Vooral tegen wie er niet bij is.
+Het plan is van ons allemaal. De uitvoering is van Henk.
+Wie hulp vraagt, krijgt een vergaderlink.
+Een evaluatie is klagen met geeltjes.
+Onze kernwaarden hangen in de gang. Daar komt nooit iemand.
+Wie zwijgt, stemt toe. Wie praat, krijgt het actiepunt.
+Een hecht team deelt alles. Behalve de oplader.
+Teamspirit is samen zuchten om dezelfde mail.
+Wij trekken één lijn. Ieder aan een ander eind.
+Een goede sfeer begint met een volle koektrommel.
+Wie de notulen maakt, bepaalt wat er gezegd is.
+Thuiswerken verbindt. Met de wasmachine.
+Een escaperoom leert je wie er nooit meer mee mag.
+Samen uit, samen thuis. Behalve bij de declaraties.
+We zitten op één lijn. Die is alleen bezet.
+Wie altijd ja zegt, heeft geen agenda meer.
+Een kantoortuin is een vergadering zonder einde.
+Feedback geven is makkelijk. Ontvangen doen we volgend kwartaal.
+Een team zonder ruzie heeft het nog niet over geld gehad.
+Wie de vaatwasser uitruimt, is de echte teamleider.
+Wij zijn zelfsturend. Niemand weet waarheen.
+Een kennismakingsrondje duurt precies de hele vergadering.
+Vertrouwen komt te voet. En vertrekt met de leaseauto.
+Wie meedenkt, mag meedoen. Wie meedoet, mag overwerken.
+Een teamdag zonder flip-over is gewoon een dagje uit.
+Samen bereik je meer. Vooral de voicemail.
+Wij helpen elkaar. Aan meer werk.
+Een vallende collega vang je op. Tenzij het een oefening is.
+Eigenaarschap is als niemand anders het wil.
+Wie de planning maakt, gaat zelf op vakantie.
+Een goed team vult elkaar aan. De vacatures niet.
+Verbinding zoek je samen. Het wachtwoord staat op het whiteboard.
+Wij vergaderen staand. Dan zijn we sneller moe.
+Wie alles deelt, heeft niets meer te vertellen op de borrel.
+Een collega is een vriend met een deadline.
+De kracht van het team zit in de bijlage.
+Wij werken agile. Het bord hangt er nog.
+Wie zich kwetsbaar opstelt, staat in de nieuwsbrief.
+Een compliment van een collega telt dubbel. Hij moest ervoor opstaan.
+Samen sterk. Apart productief.
+Een verjaardag op kantoor is zingen tegen je zin.
+Wie de groepsapp verlaat, wordt het gespreksonderwerp.
+Wij lossen het samen op. Zodra iemand begint.
+Een goed gesprek begint na de vergadering.
+Teamwork is als iedereen doet wat ik zeg.
+Wie de bal toespeelt, wil hem meestal niet terug.
+De neuzen staan dezelfde kant op. Richting de uitgang.
+Het wij-gevoel is sterk. Zij doen het werk.
