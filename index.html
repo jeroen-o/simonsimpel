@@ -94,11 +94,13 @@
         {
           "@type": "ListItem",
           "position": 1,
+          "url": "https://simonsimpel.nl/tegeltjes/151.html",
           "item": {
             "@type": "Quotation",
-            "text": "Een team zonder doel is een vergadering met koffie.",
+            "@id": "https://simonsimpel.nl/tegeltjes/151.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/151.html",
+            "text": "Zolang wij vergaderen, kan niemand een fout maken.",
             "about": "Teambuilding",
-            "position": 142,
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -108,11 +110,13 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "url": "https://simonsimpel.nl/tegeltjes/150.html",
           "item": {
             "@type": "Quotation",
-            "text": "Een merk is wat mensen zeggen als jij de kamer uit bent.",
-            "about": "Marketing",
-            "position": 141,
+            "@id": "https://simonsimpel.nl/tegeltjes/150.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/150.html",
+            "text": "Leiders eten als laatste. Daarom is de lunch altijd op.",
+            "about": "Leiderschap",
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -122,11 +126,13 @@
         {
           "@type": "ListItem",
           "position": 3,
+          "url": "https://simonsimpel.nl/tegeltjes/142.html",
           "item": {
             "@type": "Quotation",
-            "text": "Goed leiderschap begint met luisteren naar wat niet gezegd wordt.",
-            "about": "Leiderschap",
-            "position": 140,
+            "@id": "https://simonsimpel.nl/tegeltjes/142.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/142.html",
+            "text": "Een team zonder doel is een vergadering met koffie.",
+            "about": "Teambuilding",
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -136,11 +142,13 @@
         {
           "@type": "ListItem",
           "position": 4,
+          "url": "https://simonsimpel.nl/tegeltjes/141.html",
           "item": {
             "@type": "Quotation",
-            "text": "Wie alles voor iedereen wil zijn, is niets voor niemand.",
+            "@id": "https://simonsimpel.nl/tegeltjes/141.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/141.html",
+            "text": "Een merk is wat mensen zeggen als jij de kamer uit bent.",
             "about": "Marketing",
-            "position": 139,
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -150,11 +158,13 @@
         {
           "@type": "ListItem",
           "position": 5,
+          "url": "https://simonsimpel.nl/tegeltjes/140.html",
           "item": {
             "@type": "Quotation",
-            "text": "De beste teambuilding gebeurt op maandagochtend, niet op de hei.",
-            "about": "Teambuilding",
-            "position": 138,
+            "@id": "https://simonsimpel.nl/tegeltjes/140.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/140.html",
+            "text": "Goed leiderschap begint met luisteren naar wat niet gezegd wordt.",
+            "about": "Leiderschap",
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -164,11 +174,13 @@
         {
           "@type": "ListItem",
           "position": 6,
+          "url": "https://simonsimpel.nl/tegeltjes/139.html",
           "item": {
             "@type": "Quotation",
-            "text": "Een baas geeft opdrachten. Een leider geeft richting.",
-            "about": "Leiderschap",
-            "position": 137,
+            "@id": "https://simonsimpel.nl/tegeltjes/139.html#tegeltje",
+            "url": "https://simonsimpel.nl/tegeltjes/139.html",
+            "text": "Wie alles voor iedereen wil zijn, is niets voor niemand.",
+            "about": "Marketing",
             "inLanguage": "nl-NL",
             "creator": {
               "@id": "https://simonsimpel.nl/#person"
@@ -1014,6 +1026,20 @@
   .faq-item[open] summary::after { transform: rotate(45deg); }
   .faq-item p { color: var(--muted); padding: 0 0 20px; max-width: 640px; }
 
+  /* Tegel met deelknoppen */
+  .tegel-item { display: flex; flex-direction: column; gap: 14px; }
+  .tegel-acties { display: flex; justify-content: center; gap: 10px; }
+  .tegel-acties a, .tegel-acties button {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 8px 18px; border-radius: 999px;
+    border: 1.5px solid var(--tile-blue); background: transparent; color: var(--tile-blue);
+    font: 600 14px 'Manrope', system-ui, sans-serif; text-decoration: none; cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  .tegel-acties button { background: var(--tile-blue); color: var(--paper); }
+  .tegel-acties a:hover { background: var(--tile-blue); color: var(--paper); }
+  .tegel-acties button:hover { background: var(--tile-blue-dk); }
+
   /* Mobiel: geen overloop, geen iOS-zoom op velden, ruime tikdoelen */
   html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   h1, h2 { overflow-wrap: break-word; }
@@ -1243,61 +1269,99 @@
     </div>
 
     <div class="tegeltjes-grid">
+<!-- TEGELS:START (gegenereerd door tools/bouw-tegels.js, niet met de hand wijzigen) -->
 
-      <div class="tegel v2 reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Zolang wij vergaderen, kan niemand een fout maken.&rdquo;</p>
-        <div class="tegel-meta">№ 151 ✦ Teambuilding</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Zolang wij vergaderen, kan niemand een fout maken.&rdquo;</p>
+          <div class="tegel-meta">№ 151 ✦ Teambuilding</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="151" data-spreuk="Zolang wij vergaderen, kan niemand een fout maken." aria-label="Deel tegeltje 151"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/151.html" aria-label="Bekijk tegeltje 151">Bekijk</a>
+        </div>
+      </article>
 
-      <div class="tegel reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Leiders eten als laatste. Daarom is de lunch altijd op.&rdquo;</p>
-        <div class="tegel-meta">№ 150 ✦ Leiderschap</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel v2">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Leiders eten als laatste. Daarom is de lunch altijd op.&rdquo;</p>
+          <div class="tegel-meta">№ 150 ✦ Leiderschap</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="150" data-spreuk="Leiders eten als laatste. Daarom is de lunch altijd op." aria-label="Deel tegeltje 150"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/150.html" aria-label="Bekijk tegeltje 150">Bekijk</a>
+        </div>
+      </article>
 
-      <div class="tegel reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Een team zonder doel is een vergadering met koffie.&rdquo;</p>
-        <div class="tegel-meta">№ 142 ✦ Teambuilding</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel v3">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Een team zonder doel is een vergadering met koffie.&rdquo;</p>
+          <div class="tegel-meta">№ 142 ✦ Teambuilding</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="142" data-spreuk="Een team zonder doel is een vergadering met koffie." aria-label="Deel tegeltje 142"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/142.html" aria-label="Bekijk tegeltje 142">Bekijk</a>
+        </div>
+      </article>
 
-      <div class="tegel v2 reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Een merk is wat mensen zeggen als jij de kamer uit bent.&rdquo;</p>
-        <div class="tegel-meta">№ 141 ✦ Marketing</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel v3">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Een merk is wat mensen zeggen als jij de kamer uit bent.&rdquo;</p>
+          <div class="tegel-meta">№ 141 ✦ Marketing</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="141" data-spreuk="Een merk is wat mensen zeggen als jij de kamer uit bent." aria-label="Deel tegeltje 141"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/141.html" aria-label="Bekijk tegeltje 141">Bekijk</a>
+        </div>
+      </article>
 
-      <div class="tegel v3 reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Goed leiderschap begint met luisteren naar wat niet gezegd wordt.&rdquo;</p>
-        <div class="tegel-meta">№ 140 ✦ Leiderschap</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Goed leiderschap begint met luisteren naar wat niet gezegd wordt.&rdquo;</p>
+          <div class="tegel-meta">№ 140 ✦ Leiderschap</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="140" data-spreuk="Goed leiderschap begint met luisteren naar wat niet gezegd wordt." aria-label="Deel tegeltje 140"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/140.html" aria-label="Bekijk tegeltje 140">Bekijk</a>
+        </div>
+      </article>
 
-      <div class="tegel v3 reveal">
-        <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
-        <p class="tegel-quote">&ldquo;Wie alles voor iedereen wil zijn, is niets voor niemand.&rdquo;</p>
-        <div class="tegel-meta">№ 139 ✦ Marketing</div>
-      </div>
+      <article class="tegel-item reveal">
+        <div class="tegel v2">
+          <svg class="tegel-corner tl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner tr" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner bl" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <svg class="tegel-corner br" viewBox="0 0 24 24" fill="currentColor"><path d="M2 2 L10 2 Q6 2 6 6 Q6 10 2 10 Z"/></svg>
+          <p class="tegel-quote">&ldquo;Wie alles voor iedereen wil zijn, is niets voor niemand.&rdquo;</p>
+          <div class="tegel-meta">№ 139 ✦ Marketing</div>
+        </div>
+        <div class="tegel-acties">
+          <button type="button" data-delen data-nr="139" data-spreuk="Wie alles voor iedereen wil zijn, is niets voor niemand." aria-label="Deel tegeltje 139"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Delen</button>
+          <a href="tegeltjes/139.html" aria-label="Bekijk tegeltje 139">Bekijk</a>
+        </div>
+      </article>
 
+<!-- TEGELS:END -->
     </div>
   </div>
 </section>
@@ -1482,7 +1546,7 @@
       <span class="section-eyebrow">Gratis tool</span>
       <h2 class="section-title">Maak je <em>eigen</em> tegeltje.</h2>
       <p class="section-intro">
-        Heb je zelf een spreuk die op een tegeltje hoort? Tik hem in, kies een formaat, klik op download. Klaar voor LinkedIn, Facebook of Instagram. Geen account, geen watermerk, geen poespas.
+        Heb je zelf een spreuk die op een tegeltje hoort? Tik hem in, kies een formaat, klik op download. Klaar voor LinkedIn, Facebook of Instagram. Geen account, geen watermerk, geen poespas. Klaar? Publiceer je tegeltje op de <a href="https://www.facebook.com/profile.php?id=61577144241002" target="_blank" rel="noopener" style="color: var(--tile-blue); font-weight: 600; text-underline-offset: 3px;">Facebook-pagina van Simon Simpel</a>.
       </p>
       <a href="tegelmaker.html" class="btn btn-primary" style="margin-top: 12px;">
         Open de tegelmaker
@@ -1654,5 +1718,6 @@
   });
 </script>
 
+<script src="delen.js" defer></script>
 </body>
 </html>
