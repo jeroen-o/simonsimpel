@@ -29,4 +29,5 @@ const spreuk = 'Een goed idee past altijd op een tegeltje.';
     console.log('gemaakt:', naam);
   }
   await browser.close();
+  require('./gedeeld').verklein(['og-image.png', 'avatar-tegeltje.png'].map((n) => path.join(root, n)));
 })();

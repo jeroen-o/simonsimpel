@@ -2,17 +2,8 @@
 // voor kop, menu en footer. Gebruik: node tools/bouw-voorbeelden.js
 const fs = require('fs');
 const path = require('path');
-const root = path.join(__dirname, '..');
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-
-const tegels = [];
-let thema = null;
-for (const regel of fs.readFileSync(path.join(root, 'tegeltjes/voorbeelden.txt'), 'utf8').split('\n')) {
-  const r = regel.trim();
-  if (!r || r.startsWith('#')) continue;
-  const m = r.match(/^\[(\w+)\]$/);
-  if (m) thema = m[1]; else tegels.push({ thema, spreuk: r });
-}
+const { root, esc, DEELICOON, leesVoorbeelden, renderTegels, tegelpagina } = require('./gedeeld');
+const tegels = leesVoorbeelden();
 // Thema's door elkaar, in vaste volgorde: om en om uit elke lijst.
 const perThema = {};
 tegels.forEach((t) => (perThema[t.thema] = perThema[t.thema] || []).push(t));
@@ -23,7 +14,7 @@ const naam = (t) => t.charAt(0) + t.slice(1).toLowerCase();
 
 const URL_ = 'https://simonsimpel.nl/voorbeelden.html';
 const TITEL = `${tegels.length} voorbeeldtegeltjes over leiderschap, marketing en teambuilding | Simon Simpel`;
-const BESCHRIJVING = `${tegels.length} tegeltjeswijsheden van Simon Simpel over leiderschap, marketing en teambuilding. Kies er een, pas hem aan in de tegelmaker en deel hem.`;
+const BESCHRIJVING = `${tegels.length} tegeltjeswijsheden van Simon Simpel over leiderschap, marketing en teambuilding. Deel er een met één tik of pas hem aan in de tegelmaker.`;
 
 const css = `
   /* VOORBEELDEN */
@@ -47,11 +38,16 @@ const css = `
   .vb[hidden] { display: none; }
   .vb-thema { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--tile-blue); opacity: 0.7; }
   .vb blockquote { font-family: 'Fraunces', serif; font-style: italic; font-size: 18px; line-height: 1.3; color: var(--tile-blue-dk); letter-spacing: -0.01em; }
-  .vb a {
-    position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 6px 16px; border-radius: 999px;
-    border: 1.5px solid var(--tile-blue); color: var(--tile-blue); font-size: 13px; font-weight: 600; text-decoration: none;
+  .vb blockquote a { color: inherit; text-decoration: none; position: relative; }
+  .vb blockquote a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .vb-acties { position: relative; display: flex; gap: 8px; justify-content: center; }
+  .vb-acties a, .vb-acties button {
+    display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    border: 1.5px solid var(--tile-blue); background: transparent; color: var(--tile-blue);
+    font: 600 13px 'Manrope', system-ui, sans-serif; text-decoration: none;
   }
-  .vb a:hover { background: var(--tile-blue); color: var(--paper); }
+  .vb-acties button { background: var(--tile-blue); color: var(--paper); }
+  .vb-acties a:hover { background: var(--tile-blue); color: var(--paper); }
   .vb-slot { text-align: center; margin-top: 50px; color: var(--muted); }
   .vb-slot a { color: var(--tile-blue); font-weight: 600; text-underline-offset: 3px; }
   @media (max-width: 560px) {
@@ -62,14 +58,17 @@ const css = `
 
 const kaart = (t) => `      <li class="vb" data-thema="${t.thema}">
         <span class="vb-thema">${naam(t.thema)}</span>
-        <blockquote>&ldquo;${esc(t.spreuk)}&rdquo;</blockquote>
-        <a href="tegelmaker.html?spreuk=${encodeURIComponent(t.spreuk)}&amp;thema=${t.thema}" aria-label="Maak en deel dit tegeltje: ${esc(t.spreuk)}">Maak &amp; deel</a>
+        <blockquote><a href="voorbeelden/${t.slug}.html">&ldquo;${esc(t.spreuk)}&rdquo;</a></blockquote>
+        <div class="vb-acties">
+          <button type="button" data-delen data-pad="voorbeelden/${t.slug}" data-spreuk="${esc(t.spreuk)}" aria-label="Deel dit tegeltje: ${esc(t.spreuk)}">${DEELICOON} Delen</button>
+          <a href="tegelmaker.html?spreuk=${encodeURIComponent(t.spreuk)}&amp;thema=${t.thema}" aria-label="Pas dit tegeltje aan: ${esc(t.spreuk)}">Pas aan</a>
+        </div>
       </li>`;
 
 const inhoud = `<header class="page-header">
   <div class="page-eyebrow">Voorbeeldtegeltjes</div>
   <h1>${tegels.length} tegeltjes om te <em>lenen</em>.</h1>
-  <p>Inspiratie nodig voor je teamoverleg, je presentatie of de muur boven het koffieapparaat? Kies een tegeltje, pas het aan in de tegelmaker en deel het.</p>
+  <p>Inspiratie nodig voor je teamoverleg, je presentatie of de muur boven het koffieapparaat? Deel een tegeltje met één tik, of pas het aan in de tegelmaker.</p>
 </header>
 
 <main class="voorbeelden">
@@ -105,6 +104,7 @@ const filterScript = `<script>
   });
 })();
 </script>
+<script src="delen.js" defer></script>
 
 </body>`;
 
@@ -127,8 +127,29 @@ vervang(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitte
 s = s.split('https://simonsimpel.nl/contact.html').join(URL_);
 s = s.split('<a href="contact.html" class="active">').join('<a href="contact.html">');
 vervang(/\n  \/\* Mobiel: geen overloop/, `${css}\n  /* Mobiel: geen overloop`);
-vervang(/<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com">/, `<script type="application/ld+json">\n${JSON.stringify(ld)}\n</script>\n\n<link rel="preconnect" href="https://fonts.googleapis.com">`);
+vervang(/<link rel="preload" href="fonts\//, `<script type="application/ld+json">\n${JSON.stringify(ld)}\n</script>\n\n<link rel="preload" href="fonts/`);
 vervang(/<header class="page-header">[\s\S]*?<\/main>\n\n/, inhoud);
 vervang(/<\/body>/, filterScript);
 fs.writeFileSync(path.join(root, 'voorbeelden.html'), s);
-console.log(`voorbeelden.html gebouwd met ${tegels.length} tegeltjes.`);
+
+// Deelbare pagina en afbeelding per voorbeeldtegel; wat niet meer in de lijst staat, wordt opgeruimd.
+const map = path.join(root, 'voorbeelden');
+fs.mkdirSync(map, { recursive: true });
+const geldig = new Set(tegels.flatMap((t) => [`${t.slug}.html`, `${t.slug}.png`]));
+fs.readdirSync(map).filter((f) => !geldig.has(f)).forEach((f) => fs.unlinkSync(path.join(map, f)));
+gemengd.forEach((t, i) => {
+  const vorige = gemengd[i - 1], volgende = gemengd[i + 1];
+  fs.writeFileSync(path.join(map, `${t.slug}.html`), tegelpagina({
+    map: 'voorbeelden', bestand: t.slug, afbeelding: `${t.slug}.png`, spreuk: t.spreuk, thema: naam(t.thema),
+    label: `Tegeltje over ${naam(t.thema).toLowerCase()}`, kopje: `Voorbeeldtegeltje ✦ ${naam(t.thema)}`,
+    titel: `“${t.spreuk}” — tegeltje over ${naam(t.thema).toLowerCase()} | Simon Simpel`,
+    beschrijving: `Tegeltjeswijsheid van Simon Simpel over ${naam(t.thema).toLowerCase()}: “${t.spreuk}”`,
+    delen: `data-pad="voorbeelden/${t.slug}"`,
+    terug: { href: '../voorbeelden.html', tekst: 'Alle voorbeelden' },
+    vorige: vorige && { href: `${vorige.slug}.html`, tekst: 'Vorige' },
+    volgende: volgende && { href: `${volgende.slug}.html`, tekst: 'Volgende' },
+  }));
+});
+const ontbreekt = tegels.filter((t) => !fs.existsSync(path.join(map, `${t.slug}.png`)));
+renderTegels(ontbreekt.map((t) => ({ bestand: path.join(map, `${t.slug}.png`), quote: t.spreuk, theme: t.thema })))
+  .then(() => console.log(`voorbeelden.html en ${tegels.length} deelpagina's gebouwd, ${ontbreekt.length} nieuwe afbeeldingen.`));
