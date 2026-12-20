@@ -1,0 +1,113 @@
+# Deutsche Kacheln: eine pro Zeile unter dem Thema. Gleiche Reihenfolge wie Englisch und Französisch.
+# Neu bauen mit: node tools/bouw-talen.js
+[Führung]
+Wer den Weg verloren hat, nennt es Vision.
+Meine Tür steht immer offen. Ich bin nur nie da.
+Ich stehe hinter meinem Team. Da ist es sicherer.
+Eine Entscheidung zu vertagen ist auch eine Entscheidung. Nur später.
+Ich höre allen zu. Danach machen wir es auf meine Art.
+Feedback ist ein Geschenk. Umtausch ausgeschlossen.
+Wer führt, ohne dass jemand folgt, geht nur spazieren.
+Prioritäten setzen heißt wählen. Wir wählen alles.
+Eine Mission ohne Budget ist ein Wunsch mit Logo.
+Eine Krise ist eine Chance mit schlechtem Timing.
+[Marketing]
+Unsere Zielgruppe sind alle. Das spart die Marktforschung.
+Content ist König. Der König hat nur kein Budget.
+Wir sind einzigartig. Genau wie unsere Mitbewerber.
+Ein neues Logo löst alles. Außer das Problem.
+Reichweite ist schön. Umsatz ist schöner.
+Wer alles testet, bringt nichts auf den Markt.
+Premium ist dasselbe, nur mit Schleife.
+Daten lügen nicht. Das Dashboard ein bisschen.
+Unser Alleinstellungsmerkmal ist geheim. Auch für uns.
+[Teamarbeit]
+Gemeinsam sind wir stark. Vor allem an der Kaffeemaschine.
+Wir sind eine Familie. Deshalb reden wir nicht über Geld.
+Wer zuletzt lacht, war stummgeschaltet.
+Im Brainstorming gibt es keine schlechten Ideen. Nur sehr viele.
+Ein Team ist so stark wie sein schwächstes WLAN.
+Alle sind an Bord. Keiner rudert.
+Wir feiern Erfolge. Sobald wir einen finden.
+Wir organisieren uns selbst. Keiner weiß, wohin.
+Gemeinsam stark. Getrennt produktiv.
+[Kunden]
+Der Kunde hat immer recht. Außer wenn er anruft.
+Der Kunde will es billig, schnell und gut. Wählen Sie null.
+Der Kunde weiß genau, was er will. Sobald er es sieht.
+Jeder Kunde ist einzigartig. Rabatt wollen trotzdem alle.
+Ein Kunde, der nichts fragt, ist schon weg.
+Der Kunde weiß es besser. Er hat es gegoogelt.
+Den Preis vergisst der Kunde. Die Warteschleifenmusik nie.
+Jeder Kunde ist wichtig. Manche öfter.
+Der Kunde ist König. Deshalb lassen wir ihn im Foyer warten.
+[Umsatz]
+Umsatz ist Eitelkeit. Gewinn ist auch nett.
+Der Umsatz steigt. Die Kosten waren schneller.
+Wer das Ziel erreicht, bekommt ein höheres Ziel.
+Ein Angebot ist Hoffnung mit Logo.
+Die Prognose stimmt immer. Im Nachhinein.
+Die Pipeline ist voll. Es kommt nur nichts heraus.
+Ein Budget ist ein Wunsch mit Nachkommastellen.
+Gewinn ist Umsatz, der bleiben durfte.
+Geld muss rollen. Am liebsten in unsere Richtung.
+[Beschwerden]
+Eine Beschwerde ist kostenlose Beratung in gereiztem Ton.
+Wer sich nicht beschwert, hat schon gewechselt.
+Wir nehmen Ihre Beschwerde ernst. Deshalb dauert es so lange.
+Jede Beschwerde ist eine Chance. Wir haben viele Chancen.
+Eine Beschwerde in Großbuchstaben liest sich von selbst laut.
+Ihre Beschwerde ist uns wichtig. Sie sind Nummer siebzehn.
+Eine Standardantwort macht aus einer Beschwerde zwei.
+Entschuldigungen wirken am besten ohne das Wort aber.
+Die beste Beschwerdeabteilung hat nichts zu tun.
+[Meetings]
+Dieses Meeting hätte eine E-Mail sein können.
+Wer zu spät kommt, verpasst nur das Warten.
+Eine Tagesordnung ist eine Liste von Dingen, die überziehen.
+Du bist noch stummgeschaltet. Lass es ruhig so.
+Eine Vorbesprechung ist ein Meeting über das Meeting.
+Gibt es noch Fragen? Nein, nur Meinungen.
+Die Aufgabenliste wächst schneller als das Erledigte.
+Ein Meeting ist gemeinsames Nachdenken darüber, wer es macht.
+Wer ein Meeting absagt, ist der Held des Tages.
+[Danke]
+Danke. Ohne dich hätte es auch geklappt, nur viel später.
+Danke fürs Mitdenken. Du hast gedacht, ich habe mitgemacht.
+Danke für deine Geduld. Ich brauche noch mehr davon.
+Danke. Das sage ich nicht oft, also heb es gut auf.
+Danke für den Kaffee. Und für den Rest des Projekts.
+Danke. Du machst aus einem Montag fast einen Freitag.
+Danke für alles, was nicht in deiner Stellenbeschreibung steht.
+Danke fürs Gegenlesen. Du hast mich vor mir selbst gerettet.
+Danke. Einfach so. Weil es zu selten gesagt wird.
+[Für Kollegen]
+Du bist der Grund, warum ich montags trotzdem komme.
+Jemand wie du steht in keiner Stellenanzeige.
+Du weißt, wo alles ist. Bitte bleib.
+Du bist mein Lieblingsmensch im Büro. Nicht weitersagen.
+Du lachst über meine Witze. Das ist auch Arbeit.
+Du verstehst den Drucker. Das ist eine Gabe.
+Du bist das Handbuch, das nie jemand geschrieben hat.
+Ohne dich wäre das hier einfach nur ein Job.
+Ein Tag ohne dich ist ein Tag mit mehr E-Mails.
+[Für die Führungskraft]
+Für einen Chef bist du wirklich in Ordnung.
+Du gibst die Richtung vor. Wir tun so, als hätten wir sie schon gehabt.
+Du bist die beste Führungskraft, die ich dieses Jahr hatte.
+Danke für dein Vertrauen. Wir machen gern Gebrauch davon.
+Du hörst wirklich zu. Das sind wir hier nicht gewohnt.
+Du führst, wir folgen. Meistens in dieselbe Richtung.
+Für dich arbeiten wir gern länger. Bis fünf.
+Du triffst die Entscheidung. Wir nehmen den Kuchen.
+Du vertraust uns. Wir versuchen es auch.
+[Abschied]
+Du gehst. Wer weiß jetzt, wo alles ist?
+Wir werden dich vermissen. Vor allem montags.
+Du gehst, deine Tasse bleibt. So gehört sich das.
+Du hinterlässt eine Lücke. Und drei offene Tickets.
+Eine Abschiedsfeier ist ein Meeting, zu dem alle kommen.
+Du gehst in Rente. Der Wecker auch.
+Dich einzuarbeiten hat einen Monat gedauert. Dich zu ersetzen dauert ein Jahr.
+Du gehst erhobenen Hauptes und mit vollem Karton.
+Es war schön mit dir. Auch an den Tagen, an denen es nicht so aussah.

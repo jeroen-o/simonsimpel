@@ -1,0 +1,113 @@
+# English tiles: one per line under its theme. Same order as the German and French files.
+# Rebuild with: node tools/bouw-talen.js
+[Leadership]
+Lost your way? Call it a vision.
+My door is always open. I'm just never in.
+I stand behind my team. It's safer there.
+Postponing a decision is also a decision. Just later.
+I listen to everyone. Then we do it my way.
+Feedback is a gift. No returns.
+A leader without followers is just out for a walk.
+Setting priorities means choosing. We choose everything.
+A mission without a budget is a wish with a logo.
+A crisis is an opportunity with bad timing.
+[Marketing]
+Our target audience is everyone. Saves on research.
+Content is king. The king just has no budget.
+We are unique. Just like our competitors.
+A new logo fixes everything. Except the problem.
+Reach is nice. Revenue is nicer.
+Test everything and you launch nothing.
+Premium is the same thing, with a bow on it.
+Data doesn't lie. The dashboard does, a little.
+Our USP is a secret. Even to us.
+[Teamwork]
+Together we stand strong. Mostly by the coffee machine.
+We're one big family. That's why we don't talk about money.
+He who laughs last was on mute.
+There are no bad ideas in a brainstorm. Just a lot of them.
+A team is only as strong as its weakest wifi.
+Everyone is on board. Nobody is rowing.
+We celebrate our successes. As soon as we find one.
+We are self-managing. Nobody knows where to.
+Stronger together. Productive apart.
+[Customers]
+The customer is always right. Except when they call.
+The customer wants it cheap, fast and good. Pick none.
+The customer knows exactly what they want. Once they see it.
+Every customer is unique. They all just want a discount.
+A customer who asks nothing has already left.
+The customer knows better. They googled it.
+A customer forgets the price. But never the hold music.
+Every customer is important. Some more often than others.
+The customer is king. That's why we keep him waiting in the hall.
+[Revenue]
+Revenue is vanity. Profit is nice too.
+Revenue is rising. The costs got there first.
+Hit your target and you get a higher target.
+A quote is hope with a logo.
+The forecast is always right. In hindsight.
+The pipeline is full. Nothing is coming out, though.
+A budget is a wish with decimals.
+Profit is revenue that was allowed to stay.
+Money has to roll. Preferably in our direction.
+[Complaints]
+A complaint is free advice in an angry tone.
+Those who don't complain have already switched.
+We take your complaint seriously. That's why it takes so long.
+Every complaint is an opportunity. We have many opportunities.
+A complaint in capitals reads itself out loud.
+Your complaint is important to us. You are number seventeen.
+A standard reply turns one complaint into two.
+Apologies work best without the word but.
+The best complaints department has nothing to do.
+[Meetings]
+This meeting could have been an email.
+Arrive late and all you miss is the waiting.
+An agenda is a list of things that will overrun.
+You're still on mute. Let's keep it that way.
+A pre-meeting is a meeting about the meeting.
+Any questions? No, only opinions.
+The action list grows faster than the actions.
+A meeting is thinking together about who will do it.
+Whoever cancels a meeting is the hero of the day.
+[Thank you]
+Thank you. It would have worked without you, just much later.
+Thanks for thinking along. You thought, I went along.
+Thank you for your patience. I'm going to need more of it.
+Thank you. I don't say this often, so keep it somewhere safe.
+Thanks for the coffee. And for the rest of the project.
+Thank you. You make a Monday feel almost like a Friday.
+Thank you for everything that isn't in your job description.
+Thanks for proofreading. You saved me from myself.
+Thank you. Just because. It isn't said often enough.
+[For colleagues]
+You are the reason I still show up on Mondays.
+A colleague like you isn't in any job ad.
+You know where everything is. Please stay.
+You're my favourite colleague. Don't tell anyone.
+You laugh at my jokes. That counts as work.
+You understand the printer. That's a gift.
+You are the manual nobody ever wrote.
+Without you, this would just be a job.
+A day without you is a day with more email.
+[For the boss]
+For a boss, you're really not bad at all.
+You give direction. We pretend we already had one.
+You're the best manager I've had all year.
+Thank you for your trust. We're happy to make use of it.
+You really listen. We're not used to that here.
+You lead, we follow. Usually in the same direction.
+For you, we gladly keep working. Until five.
+You make the decision. We take the cake.
+You trust us. We're trying to as well.
+[Farewell]
+You're leaving. Who knows where everything is now?
+We're going to miss you. Especially on Mondays.
+You go, your mug stays. Those are the rules.
+You leave a gap behind. And three open tickets.
+A farewell party is a meeting everyone shows up for.
+You're retiring. So is your alarm clock.
+Training you took a month. Replacing you will take a year.
+You leave with your head held high and a full box.
+It was good having you. Even on the days it didn't look like it.

@@ -95,6 +95,10 @@ const regels = [
   ...vast.map(([p, f, pr]) => `  <url><loc>${SITE}${p}</loc><lastmod>${p === '' ? vandaag : (oudeDatum(SITE + p) || vandaag)}</lastmod><changefreq>${f}</changefreq><priority>${pr}</priority></url>`),
   ...tegels.map((t) => `  <url><loc>${SITE}tegeltjes/${naam(t)}.html</loc><lastmod>${t.datum || oudeDatum(`${SITE}tegeltjes/${naam(t)}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>`),
   ...leesVoorbeelden().map((v) => `  <url><loc>${SITE}voorbeelden/${v.slug}.html</loc><lastmod>${oudeDatum(`${SITE}voorbeelden/${v.slug}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>`),
+  ...['en', 'de', 'fr'].filter((c) => fs.existsSync(path.join(root, `tegeltjes/voorbeelden.${c}.txt`))).flatMap((c) => [
+    `  <url><loc>${SITE}${c}/</loc><lastmod>${oudeDatum(`${SITE}${c}/`) || vandaag}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`,
+    ...leesVoorbeelden(`tegeltjes/voorbeelden.${c}.txt`).map((v) => `  <url><loc>${SITE}${c}/${v.slug}.html</loc><lastmod>${oudeDatum(`${SITE}${c}/${v.slug}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>`),
+  ]),
 ];
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${regels.join('\n')}\n</urlset>\n`);
 console.log(`${tegels.length} tegelpagina's, raster met ${recent.length} tegels, sitemap bijgewerkt.`);
