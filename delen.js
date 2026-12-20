@@ -1,9 +1,9 @@
-/* Deelvenster voor tegeltjes. Gebruik: <button data-delen data-nr="150" data-spreuk="...">.
+/* Deelvenster voor tegeltjes. Gebruik: <button data-delen data-nr="150" data-spreuk="...">
+   of, voor een voorbeeldtegel, data-pad="voorbeelden/<naam>" in plaats van data-nr.
    Geen opslag, geen tracking: alleen deellinks en de deelfunctie van het apparaat. */
 (function () {
   var BASIS = new URL('.', document.currentScript.src).href;       // map van dit script (werkt ook lokaal)
   var SITE = 'https://simonsimpel.nl/';
-  var png = function (nr) { return 'tegeltjes/simonsimpel-nr' + nr + '-square-1080x1080.png'; };
 
   var css = '' +
     '.delen-dialog{border:1.5px solid #1c3a6e;border-radius:16px;padding:0;background:#faf6ec;color:#1a1a1a;width:min(420px,calc(100vw - 32px));font-family:Manrope,system-ui,sans-serif;box-shadow:0 24px 60px rgba(20,40,78,.28)}' +
@@ -51,27 +51,30 @@
   var status = dialog.querySelector('.delen-status');
   var huidig = null;   // { nr, spreuk, url, tekst, bestand }
 
-  function open(nr, spreuk) {
-    var url = SITE + 'tegeltjes/' + nr + '.html';
+  function open(nr, pad, spreuk) {
+    var url = SITE + (pad || 'tegeltjes/' + nr) + '.html';
+    var beeld = BASIS + (pad ? pad + '.png' : 'tegeltjes/simonsimpel-nr' + nr + '-square-1080x1080.png');
+    var naam = 'simonsimpel-tegeltje' + (nr ? '-' + nr : '') + '.png';
+    var onderwerp = nr ? 'Tegeltje \u2116 ' + nr + ' van Simon Simpel' : 'Tegeltje van Simon Simpel';
     var tekst = '\u201C' + spreuk + '\u201D \u2014 Simon Simpel';
     var e = encodeURIComponent;
-    huidig = { nr: nr, spreuk: spreuk, url: url, tekst: tekst, bestand: null };
+    huidig = { onderwerp: onderwerp, spreuk: spreuk, url: url, tekst: tekst, bestand: null };
     dialog.querySelector('.delen-spreuk').textContent = '\u201C' + spreuk + '\u201D';
     q('whatsapp').href = 'https://wa.me/?text=' + e(tekst + ' ' + url);
     q('linkedin').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + e(url);
     q('facebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + e(url);
     q('x').href = 'https://twitter.com/intent/tweet?text=' + e(tekst) + '&url=' + e(url);
     q('telegram').href = 'https://t.me/share/url?url=' + e(url) + '&text=' + e(tekst);
-    q('mail').href = 'mailto:?subject=' + e('Tegeltje \u2116 ' + nr + ' van Simon Simpel') + '&body=' + e(tekst + '\n\n' + url);
-    q('download').href = BASIS + png(nr);
-    q('download').setAttribute('download', 'simonsimpel-tegeltje-' + nr + '.png');
+    q('mail').href = 'mailto:?subject=' + e(onderwerp) + '&body=' + e(tekst + '\n\n' + url);
+    q('download').href = beeld;
+    q('download').setAttribute('download', naam);
     q('systeem').hidden = !navigator.share;
     status.textContent = '';
     // Afbeelding alvast ophalen, zodat delen direct na de tik kan (vereist door iOS).
     if (navigator.share && window.fetch && window.File) {
       var doel = huidig;
-      fetch(BASIS + png(nr)).then(function (r) { return r.ok ? r.blob() : null; }).then(function (b) {
-        if (b) doel.bestand = new File([b], 'simonsimpel-tegeltje-' + nr + '.png', { type: 'image/png' });
+      fetch(beeld).then(function (r) { return r.ok ? r.blob() : null; }).then(function (b) {
+        if (b) doel.bestand = new File([b], naam, { type: 'image/png' });
       }).catch(function () {});
     }
     if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
@@ -79,7 +82,7 @@
   function sluit() { if (dialog.close) dialog.close(); else dialog.removeAttribute('open'); }
 
   q('systeem').addEventListener('click', function () {
-    var d = { title: 'Tegeltje \u2116 ' + huidig.nr + ' van Simon Simpel', text: huidig.tekst, url: huidig.url };
+    var d = { title: huidig.onderwerp, text: huidig.tekst, url: huidig.url };
     if (huidig.bestand && navigator.canShare && navigator.canShare({ files: [huidig.bestand] })) d.files = [huidig.bestand];
     navigator.share(d).catch(function () {});
   });
@@ -96,6 +99,6 @@
     var knop = ev.target.closest && ev.target.closest('[data-delen]');
     if (!knop) return;
     ev.preventDefault();
-    open(knop.getAttribute('data-nr'), knop.getAttribute('data-spreuk'));
+    open(knop.getAttribute('data-nr'), knop.getAttribute('data-pad'), knop.getAttribute('data-spreuk'));
   });
 })();

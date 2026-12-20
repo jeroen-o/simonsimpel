@@ -48,35 +48,9 @@
   }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-  body { font-family: 'Manrope', system-ui, sans-serif; background: #f4ecd8; color: #1a1a1a; line-height: 1.6; }
-  a { color: #1c3a6e; }
-  .kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 760px; margin: 0 auto; padding: 16px 20px; }
-  .merk { display: flex; align-items: center; gap: 12px; min-height: 44px; text-decoration: none; color: #1a1a1a; font-family: 'Fraunces', Georgia, serif; font-size: 22px; font-weight: 600; }
-  .merk span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 8px; background: #1c3a6e; color: #faf6ec; font-weight: 700; }
-  .merk em { color: #1c3a6e; }
-  .terug { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; font-size: 15px; }
-  main { max-width: 760px; margin: 0 auto; padding: 8px 20px 56px; text-align: center; }
-  .label { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #1c3a6e; }
-  h1 { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(26px, 5vw, 40px); line-height: 1.2; color: #14284e; margin: 10px 0 24px; overflow-wrap: break-word; }
-  .tegelbeeld { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; border-radius: 8px; box-shadow: 0 14px 28px -14px rgba(28,58,110,.35), 0 6px 12px -6px rgba(28,58,110,.18); }
-  .acties { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 28px 0 0; }
-  .knop { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 10px 24px; border-radius: 999px; border: 1.5px solid #1c3a6e; background: transparent; color: #1c3a6e; font: 600 16px 'Manrope', system-ui, sans-serif; text-decoration: none; cursor: pointer; }
-  .knop.vol { background: #1c3a6e; color: #faf6ec; }
-  .blader { display: flex; justify-content: space-between; gap: 12px; max-width: 520px; margin: 28px auto 0; font-weight: 600; font-size: 15px; }
-  .blader a { display: inline-flex; align-items: center; min-height: 44px; }
-  .mail { margin: 40px auto 0; max-width: 520px; padding: 24px; border-radius: 16px; background: #1c3a6e; color: #faf6ec; }
-  .mail h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 24px; margin-bottom: 6px; }
-  .mail p { opacity: 0.9; margin-bottom: 16px; }
-  .mail .knop { background: #faf6ec; color: #14284e; border-color: #faf6ec; }
-  footer { text-align: center; font-size: 14px; color: #5a5a5a; padding: 0 20px 40px; }
-  footer a { display: inline-block; padding: 12px 8px; }
-</style>
+<link rel="preload" href="../fonts/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../tegelpagina.css">
 </head>
 <body>
 <header class="kop">
@@ -86,7 +60,7 @@
 <main>
   <p class="label">№ 151 ✦ Teambuilding</p>
   <h1>&ldquo;Zolang wij vergaderen, kan niemand een fout maken.&rdquo;</h1>
-  <img class="tegelbeeld" src="simonsimpel-nr151-square-1080x1080.png" width="1080" height="1080" alt="Tegeltje № 151 met de spreuk: Zolang wij vergaderen, kan niemand een fout maken.">
+  <img class="tegelbeeld" src="simonsimpel-nr151-square-1080x1080.png" width="1080" height="1080" alt="Tegeltje met de spreuk: Zolang wij vergaderen, kan niemand een fout maken.">
   <div class="acties">
     <button type="button" class="knop vol" data-delen data-nr="151" data-spreuk="Zolang wij vergaderen, kan niemand een fout maken."><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> Deel dit tegeltje</button>
     <a class="knop" href="simonsimpel-nr151-square-1080x1080.png" download="simonsimpel-tegeltje-151.png">Download</a>
