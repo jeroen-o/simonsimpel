@@ -1,5 +1,5 @@
 /* Deelvenster voor tegeltjes. Gebruik: <button data-delen data-nr="150" data-spreuk="...">
-   of, voor een voorbeeldtegel, data-pad="voorbeelden/<naam>" in plaats van data-nr.
+   data-pad="<map>/<paginanaam>" data-spreuk="..." en optioneel data-beeld (pad van de PNG) en data-nr.
    Geen opslag, geen tracking: alleen deellinks en de deelfunctie van het apparaat. */
 (function () {
   var BASIS = new URL('.', document.currentScript.src).href;       // map van dit script (werkt ook lokaal)
@@ -51,9 +51,9 @@
   var status = dialog.querySelector('.delen-status');
   var huidig = null;   // { nr, spreuk, url, tekst, bestand }
 
-  function open(nr, pad, spreuk) {
-    var url = SITE + (pad || 'tegeltjes/' + nr) + '.html';
-    var beeld = BASIS + (pad ? pad + '.png' : 'tegeltjes/simonsimpel-nr' + nr + '-square-1080x1080.png');
+  function open(nr, pad, beeldpad, spreuk) {
+    var url = SITE + pad + '.html';
+    var beeld = BASIS + (beeldpad || pad + '.png');
     var naam = 'simonsimpel-tegeltje' + (nr ? '-' + nr : '') + '.png';
     var onderwerp = nr ? 'Tegeltje \u2116 ' + nr + ' van Simon Simpel' : 'Tegeltje van Simon Simpel';
     var tekst = '\u201C' + spreuk + '\u201D \u2014 Simon Simpel';
@@ -99,6 +99,6 @@
     var knop = ev.target.closest && ev.target.closest('[data-delen]');
     if (!knop) return;
     ev.preventDefault();
-    open(knop.getAttribute('data-nr'), knop.getAttribute('data-pad'), knop.getAttribute('data-spreuk'));
+    open(knop.getAttribute('data-nr'), knop.getAttribute('data-pad'), knop.getAttribute('data-beeld'), knop.getAttribute('data-spreuk'));
   });
 })();

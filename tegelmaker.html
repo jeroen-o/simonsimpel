@@ -583,6 +583,14 @@
           <option value="LEIDERSCHAP">Leiderschap</option>
           <option value="MARKETING">Marketing</option>
           <option value="TEAMBUILDING" selected>Teambuilding</option>
+          <option value="KLANT">Klant</option>
+          <option value="OMZET">Omzet</option>
+          <option value="KLACHT">Klacht</option>
+          <option value="VERGADEREN">Vergaderen</option>
+          <option value="DANK JE WEL">Dank je wel</option>
+          <option value="VOOR DE COLLEGA'S">Voor de collega's</option>
+          <option value="VOOR DE LEIDINGGEVENDE">Voor de leidinggevende</option>
+          <option value="AFSCHEID">Afscheid</option>
           <option value="">— geen thema —</option>
         </select>
       </div>
@@ -830,10 +838,13 @@ function tileComponent(tx, ty, size, opts) {
   const { quote, theme, number, showBrand, showAvatar } = opts;
   const padding = size * 0.055;
   const lines = wrapText(quote, 18);
-  const fontSize = fitFont(lines, size * 0.085);
+  // Lettergrootte: eerst op lengte, daarna zo nodig kleiner tot de tekst in het tekstvak past.
+  const maxH = size * (showAvatar ? 0.56 : 0.66);
+  let fontSize = fitFont(lines, size * 0.085);
+  while (lines.length * fontSize * 1.22 > maxH && fontSize > size * 0.03) fontSize -= 1;
   const lineHeight = fontSize * 1.22;
   const totalH = lines.length * lineHeight;
-  const avatarOffset = showAvatar ? size * 0.10 : 0;
+  const avatarOffset = showAvatar ? size * 0.08 : 0;
   const startY = (size - totalH) / 2 + fontSize * 0.85 - avatarOffset / 2;
   const cornerSize = size * 0.04;
   const innerPad = size * 0.04;
@@ -860,8 +871,10 @@ function tileComponent(tx, ty, size, opts) {
           opacity="0.55">SimonSimpel.nl</text>
   ` : '';
 
+  // Avatar rechtsonder, altijd binnen de rand. De tekst wordt er later overheen getekend.
+  const avatarScale = size * 0.0024;
   const avatarBlock = showAvatar
-    ? avatarSVG(size * 0.0035, size/2 - (60 * size * 0.0035), size - padding - (130 * size * 0.0035))
+    ? avatarSVG(avatarScale, size - innerPad - size * 0.05 - (120 * avatarScale), size - padding - size * 0.02 - (122 * avatarScale))
     : '';
 
   const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -885,11 +898,12 @@ function tileComponent(tx, ty, size, opts) {
               size - innerPad - size*0.022 - cornerSize, size - innerPad - size*0.022 - cornerSize,
               cornerSize)}
     ${brandBlock}
+    ${avatarBlock}
     <text x="${size/2}" y="${startY}" font-family="Georgia, serif" font-style="italic" font-weight="500"
-          font-size="${fontSize}" fill="#14284e" text-anchor="middle" letter-spacing="-1">
+          font-size="${fontSize}" fill="#14284e" text-anchor="middle" letter-spacing="-1"
+          ${showAvatar ? `stroke="#f6f0dc" stroke-width="${fontSize * 0.16}" stroke-linejoin="round" paint-order="stroke"` : ''}>
       ${lineSpans}
     </text>
-    ${avatarBlock}
     ${themeBlock}
   </g>`;
 }
@@ -955,8 +969,8 @@ function buildSVG(opts) {
       <text y="60" font-family="Georgia, serif" font-weight="700" font-size="62" fill="#1a1a1a" letter-spacing="-2">Simon<tspan font-style="italic" fill="#c8553d">Simpel.nl</tspan></text>
       <text y="105" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#1c3a6e">Een goed idee past altijd op een tegeltje.</text>
       ${opts.theme ? `<g transform="translate(0, 135)">
-        <rect x="0" y="0" width="${opts.theme.length*8 + 30}" height="30" rx="15" fill="none" stroke="#1c3a6e" stroke-width="1.5"/>
-        <text x="${(opts.theme.length*8 + 30)/2}" y="20" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1c3a6e" text-anchor="middle">${opts.theme}</text>
+        <rect x="0" y="0" width="${opts.theme.length*10.5 + 30}" height="30" rx="15" fill="none" stroke="#1c3a6e" stroke-width="1.5"/>
+        <text x="${(opts.theme.length*10.5 + 30)/2}" y="20" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#1c3a6e" text-anchor="middle">${opts.theme}</text>
       </g>` : ''}
     </g>
     <g filter="url(#tileShadow)" transform="rotate(-3 ${tileX + tileSize/2} ${tileY + tileSize/2})">
