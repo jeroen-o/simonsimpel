@@ -59,7 +59,7 @@ const TALEN = {
     alt: 'Tegeltje met de spreuk:', van: 'van Simon Simpel', ogExtra: 'Elke vrijdag een nieuw tegeltje in je mailbox.',
     deel: 'Deel dit tegeltje', download: 'Download', andere: 'Andere tegeltjes',
     ctaTitel: 'Elke vrijdag een tegeltje', ctaTekst: 'Eén of twee tegeltjes per week in je mailbox. Gratis, zonder poeha.', ctaKnop: 'Schrijf je in', ctaHref: '../index.html#nieuwsbrief',
-    voet: [['../index.html', 'SimonSimpel.nl'], ['../tegelmaker.html', 'Tegelmaker'], ['../voorbeelden.html', 'Voorbeeldtegeltjes'], ['../privacy.html', 'Privacy']] },
+    voet: [['../index.html', 'SimonSimpel.nl'], ['../archief.html', 'Archief'], ['../tegelmaker.html', 'Tegelmaker'], ['../voorbeelden.html', 'Voorbeeldtegeltjes'], ['../privacy.html', 'Privacy']] },
   en: { naam: 'English', html: 'en', locale: 'en_GB', q: ['\u201C', '\u201D'],
     alt: 'Tile with the saying:', van: 'by Simon Simpel', ogExtra: 'Dutch tile wisdom for the workplace.',
     deel: 'Share this tile', download: 'Download', andere: 'Other tiles',
@@ -159,4 +159,25 @@ ${JSON.stringify(ld, null, 2)}
 `;
 }
 
-module.exports = { root, SITE, TALEN, esc, themanaam, slug, DEELICOON, leesVoorbeelden, renderTegels, verklein, tegelpagina };
+// Bouwt een gewone sitepagina (met menu en footer) uit contact.html als sjabloon.
+// o: { bestand, titel, beschrijving, css, inhoud, scripts, ld, kop (extra regels in <head>) }
+function sitepagina(o) {
+  const url = `${SITE}${o.bestand}`;
+  let s = fs.readFileSync(path.join(root, 'contact.html'), 'utf8');
+  const vervang = (re, nieuw) => { if (!re.test(s)) throw new Error('Sjabloon contact.html gewijzigd, niet gevonden: ' + re); s = s.replace(re, () => nieuw); };
+  vervang(/<title>[\s\S]*?<\/title>/, `<title>${esc(o.titel)}</title>`);
+  vervang(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(o.beschrijving)}">`);
+  vervang(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(o.titel)}">`);
+  vervang(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(o.beschrijving)}">`);
+  vervang(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(o.titel)}">`);
+  vervang(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(o.beschrijving)}">`);
+  s = s.split(`${SITE}contact.html`).join(url);
+  s = s.split('<a href="contact.html" class="active">').join('<a href="contact.html">');
+  vervang(/\n  \/\* Mobiel: geen overloop/, `${o.css}\n  /* Mobiel: geen overloop`);
+  vervang(/<link rel="preload" href="fonts\//, `${o.kop ? o.kop + '\n' : ''}<script type="application/ld+json">\n${JSON.stringify(o.ld)}\n</script>\n\n<link rel="preload" href="fonts/`);
+  vervang(/<header class="page-header">[\s\S]*?<\/main>\n\n/, o.inhoud);
+  vervang(/<\/body>/, `${o.scripts || ''}</body>`);
+  fs.writeFileSync(path.join(root, o.bestand), s);
+}
+
+module.exports = { root, SITE, TALEN, esc, themanaam, slug, DEELICOON, leesVoorbeelden, renderTegels, verklein, tegelpagina, sitepagina };
