@@ -10,7 +10,7 @@ Taal: Nederlands. Thema's: leiderschap, marketing, teambuilding. Elk tegeltje he
 - [Tegelmaker](https://simonsimpel.nl/tegelmaker.html): gratis tool om een eigen spreuk als tegeltje te downloaden (PNG of SVG) voor LinkedIn, Facebook of Instagram. Geen account, geen watermerk.
 - [Archief](https://simonsimpel.nl/archief.html): alle genummerde tegeltjes, nieuwste eerst, met filter op thema en een eigen pagina per tegeltje.
 - [Voorbeeldtegeltjes](https://simonsimpel.nl/voorbeelden.html): 956 tegeltjeswijsheden in elf thema's (leiderschap, marketing, teambuilding, klant, omzet, klacht, vergaderen, dank je wel, voor de collega's, voor de leidinggevende, afscheid), te filteren, te delen en over te nemen in de tegelmaker.
-- [English tiles](https://simonsimpel.nl/en/), [Deutsche Kacheln](https://simonsimpel.nl/de/), [Carreaux en français](https://simonsimpel.nl/fr/): per taal 100 herschreven tegeltjes in elf thema's, elk met eigen deelpagina.
+- [English tiles](https://simonsimpel.nl/en/), [Deutsche Kacheln](https://simonsimpel.nl/de/), [Carreaux en français](https://simonsimpel.nl/fr/): per taal 957 herschreven tegeltjes in elf thema's, elk met eigen deelpagina.
 - [Contact](https://simonsimpel.nl/contact.html): contactformulier.
 - [Privacyverklaring](https://simonsimpel.nl/privacy.html): wat er met je e-mailadres gebeurt.
 
