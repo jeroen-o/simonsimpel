@@ -63,18 +63,18 @@ const TALEN = {
   en: { naam: 'English', html: 'en', locale: 'en_GB', q: ['\u201C', '\u201D'],
     alt: 'Tile with the saying:', van: 'by Simon Simpel', ogExtra: 'Dutch tile wisdom for the workplace.',
     deel: 'Share this tile', download: 'Download', andere: 'Other tiles',
-    ctaTitel: 'Make your own tile', ctaTekst: 'Type your own saying and download it as an image. Free, no account. The tool is in Dutch.', ctaKnop: 'Open the tile maker', ctaHref: '../tegelmaker.html',
-    voet: [['index.html', 'All English tiles'], ['../index.html', 'SimonSimpel.nl (Dutch)'], ['../privacy.html', 'Privacy (Dutch)']] },
+    ctaTitel: 'Make your own tile', ctaTekst: 'Type your own saying and download it as an image. Free, no account.', ctaKnop: 'Open the tile maker', ctaHref: 'tegelmaker.html',
+    voet: [['index.html', 'All English tiles'], ['home.html', 'About Simon Simpel'], ['tegelmaker.html', 'Tile maker'], ['../index.html', 'SimonSimpel.nl (Dutch)'], ['../privacy.html', 'Privacy (Dutch)']] },
   de: { naam: 'Deutsch', html: 'de', locale: 'de_DE', q: ['\u201E', '\u201C'],
     alt: 'Kachel mit dem Spruch:', van: 'von Simon Simpel', ogExtra: 'Niederländische Kachelweisheit fürs Büro.',
     deel: 'Diese Kachel teilen', download: 'Herunterladen', andere: 'Weitere Kacheln',
-    ctaTitel: 'Eigene Kachel gestalten', ctaTekst: 'Eigenen Spruch eintippen und als Bild herunterladen. Kostenlos, ohne Konto. Das Tool ist auf Niederländisch.', ctaKnop: 'Zum Kachel-Generator', ctaHref: '../tegelmaker.html',
-    voet: [['index.html', 'Alle deutschen Kacheln'], ['../index.html', 'SimonSimpel.nl (Niederländisch)'], ['../privacy.html', 'Datenschutz (Niederländisch)']] },
+    ctaTitel: 'Eigene Kachel gestalten', ctaTekst: 'Eigenen Spruch eintippen und als Bild herunterladen. Kostenlos, ohne Konto.', ctaKnop: 'Zum Kachel-Generator', ctaHref: 'tegelmaker.html',
+    voet: [['index.html', 'Alle deutschen Kacheln'], ['home.html', 'Über Simon Simpel'], ['tegelmaker.html', 'Kachel-Generator'], ['../index.html', 'SimonSimpel.nl (Niederländisch)'], ['../privacy.html', 'Datenschutz (Niederländisch)']] },
   fr: { naam: 'Français', html: 'fr', locale: 'fr_FR', q: ['\u00AB\u00A0', '\u00A0\u00BB'],
     alt: 'Carreau avec la maxime :', van: 'de Simon Simpel', ogExtra: 'La sagesse néerlandaise sur carreau, pour le bureau.',
     deel: 'Partager ce carreau', download: 'Télécharger', andere: 'Autres carreaux',
-    ctaTitel: 'Créez votre propre carreau', ctaTekst: 'Saisissez votre maxime et téléchargez-la en image. Gratuit, sans compte. L\'outil est en néerlandais.', ctaKnop: 'Ouvrir le générateur', ctaHref: '../tegelmaker.html',
-    voet: [['index.html', 'Tous les carreaux en français'], ['../index.html', 'SimonSimpel.nl (néerlandais)'], ['../privacy.html', 'Confidentialité (néerlandais)']] },
+    ctaTitel: 'Créez votre propre carreau', ctaTekst: 'Saisissez votre maxime et téléchargez-la en image. Gratuit, sans compte.', ctaKnop: 'Ouvrir le générateur', ctaHref: 'tegelmaker.html',
+    voet: [['index.html', 'Tous les carreaux en français'], ['home.html', 'À propos de Simon Simpel'], ['tegelmaker.html', 'Générateur'], ['../index.html', 'SimonSimpel.nl (néerlandais)'], ['../privacy.html', 'Confidentialité (néerlandais)']] },
 };
 
 // Deelbare pagina voor één tegel. o: { taal, map, bestand, afbeelding, label, kopje, spreuk, thema, titel, beschrijving,
@@ -129,7 +129,7 @@ ${JSON.stringify(ld, null, 2)}
 </head>
 <body>
 <header class="kop">
-  <a href="../index.html" class="merk"><span>S</span>Simon&nbsp;<em>Simpel</em></a>
+  <a href="${o.taal && o.taal !== 'nl' ? 'home.html' : '../index.html'}" class="merk"><span>S</span>Simon&nbsp;<em>Simpel</em></a>
   <a href="${o.terug.href}" class="terug">${o.terug.tekst}</a>
 </header>
 <main>
