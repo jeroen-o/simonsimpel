@@ -194,9 +194,12 @@ const regels = [
   ...tegels.map((t) => `  <url><loc>${SITE}tegeltjes/${naam(t)}.html</loc><lastmod>${t.datum || oudeDatum(`${SITE}tegeltjes/${naam(t)}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>`),
   ...leesVoorbeelden().map((v) => `  <url><loc>${SITE}voorbeelden/${v.slug}.html</loc><lastmod>${oudeDatum(`${SITE}voorbeelden/${v.slug}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>`),
   ...['en', 'de', 'fr'].filter((c) => fs.existsSync(path.join(root, `tegeltjes/voorbeelden.${c}.txt`))).flatMap((c) => [
+    ...['home.html', 'tegelmaker.html'].map((p) => `  <url><loc>${SITE}${c}/${p}</loc><lastmod>${vandaag}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`),
     `  <url><loc>${SITE}${c}/</loc><lastmod>${oudeDatum(`${SITE}${c}/`) || vandaag}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>`,
     ...leesVoorbeelden(`tegeltjes/voorbeelden.${c}.txt`).map((v) => `  <url><loc>${SITE}${c}/${v.slug}.html</loc><lastmod>${oudeDatum(`${SITE}${c}/${v.slug}.html`) || vandaag}</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>`),
   ]),
 ];
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${regels.join('\n')}\n</urlset>\n`);
+// Vertaalde homepage en tegelmaker volgen de Nederlandse bron
+require('./bouw-vertaald').bouw();
 console.log(`${tegels.length} tegelpagina's, archief, raster met ${recent.length} tegels, sitemap bijgewerkt.`);
