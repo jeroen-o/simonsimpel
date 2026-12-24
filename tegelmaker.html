@@ -8,6 +8,13 @@
 <meta name="keywords" content="tegelmaker, tegeltje maken, social media afbeelding, LinkedIn afbeelding, Instagram quote, Simon Simpel tool">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://simonsimpel.nl/tegelmaker.html">
+<!-- HREFLANG:START -->
+<link rel="alternate" hreflang="nl" href="https://simonsimpel.nl/tegelmaker.html">
+<link rel="alternate" hreflang="en" href="https://simonsimpel.nl/en/tegelmaker.html">
+<link rel="alternate" hreflang="de" href="https://simonsimpel.nl/de/tegelmaker.html">
+<link rel="alternate" hreflang="fr" href="https://simonsimpel.nl/fr/tegelmaker.html">
+<link rel="alternate" hreflang="x-default" href="https://simonsimpel.nl/tegelmaker.html">
+<!-- HREFLANG:END -->
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simonsimpel.nl/tegelmaker.html">
@@ -506,6 +513,20 @@
   @media (max-width: 360px) {
     .page-header h1 { font-size: 34px; }
   }
+  /* Taalkeuze */
+  .taal-switch { display: inline-flex; align-items: center; gap: 2px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
+  .taal-switch a, .taal-switch span { padding: 6px 5px; text-decoration: none; color: var(--muted, #5a5a5a); }
+  .taal-switch a:hover { color: var(--tile-blue, #1c3a6e); }
+  .taal-switch span { color: var(--tile-blue, #1c3a6e); border-bottom: 2px solid currentColor; }
+  .nav-links .taal-switch a { font-size: 13px; font-weight: 700; }
+  .mobile-menu .taal-switch { justify-content: center; gap: 8px; margin-top: 8px; font-size: 16px; }
+  .mobile-menu .taal-switch a, .mobile-menu .taal-switch span { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; border-bottom: 0; }
+  .mobile-menu .taal-switch span { text-decoration: underline; text-underline-offset: 5px; }
+  @media (max-width: 1180px) and (min-width: 901px) {
+    .nav-links { gap: 14px; }
+    .nav-links a { font-size: 14px; }
+    .nav-links a[href$="contact.html"] { display: none; }
+  }
 </style>
 <noscript><style>.reveal, .fade-up { opacity: 1 !important; transform: none !important; animation: none !important; }</style></noscript>
 </head>
@@ -523,6 +544,7 @@
       <a href="index.html#thema">Thema's</a>
       <a href="tegelmaker.html" class="active">Tegelmaker</a>
       <a href="contact.html">Contact</a>
+      <!-- TALEN:START --><span class="taal-switch" aria-label="Taal"><span aria-current="page">NL</span><a href="en/tegelmaker.html" hreflang="en" lang="en">EN</a><a href="de/tegelmaker.html" hreflang="de" lang="de">DE</a><a href="fr/tegelmaker.html" hreflang="fr" lang="fr">FR</a></span><!-- TALEN:END -->
       <a href="index.html#nieuwsbrief" class="nav-cta">Inschrijven</a>
     </div>
     <button class="menu-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu">
@@ -539,6 +561,7 @@
   <a href="contact.html">Contact</a>
   <a href="privacy.html">Privacy</a>
   <a href="index.html#nieuwsbrief" class="mobile-cta">Inschrijven op de vrijdagmail</a>
+  <!-- TALEN:START --><span class="taal-switch" aria-label="Taal"><span aria-current="page">NL</span><a href="en/tegelmaker.html" hreflang="en" lang="en">EN</a><a href="de/tegelmaker.html" hreflang="de" lang="de">DE</a><a href="fr/tegelmaker.html" hreflang="fr" lang="fr">FR</a></span><!-- TALEN:END -->
   <div class="mobile-menu-socials">
     <a href="https://www.linkedin.com/in/simon-simpel" target="_blank" rel="noopener" aria-label="LinkedIn">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 1 1 8.3 6.5a1.78 1.78 0 0 1-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0 0 13 14.19a.66.66 0 0 0 0 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 0 1 2.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>

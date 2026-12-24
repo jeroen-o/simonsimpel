@@ -39,7 +39,7 @@ const vul = (s, w) => s.replace(/\{(\w+)\}/g, (_, k) => w[k]);
     const u = UI[c], t = TALEN[c], tegels = data[c];
     const map = path.join(root, c);
     fs.mkdirSync(map, { recursive: true });
-    const geldig = new Set(['index.html', ...tegels.flatMap((x) => [`${x.slug}.html`, `${x.slug}.png`])]);
+    const geldig = new Set(['index.html', 'home.html', 'tegelmaker.html', ...tegels.flatMap((x) => [`${x.slug}.html`, `${x.slug}.png`])]);
     fs.readdirSync(map).filter((f) => !geldig.has(f)).forEach((f) => fs.unlinkSync(path.join(map, f)));
     const themas = [...new Set(tegels.map((x) => x.thema))];
     const citaat = (x) => `${t.q[0]}${x.spreuk}${t.q[1]}`;
@@ -98,7 +98,7 @@ ${JSON.stringify(ld)}
 </head>
 <body class="overzicht">
 <header class="kop breed">
-  <a href="../index.html" class="merk"><span>S</span>Simon&nbsp;<em>Simpel</em></a>
+  <a href="home.html" class="merk"><span>S</span>Simon&nbsp;<em>Simpel</em></a>
   <nav class="talen" aria-label="Language">${talen}</nav>
 </header>
 <main class="breed">
@@ -135,6 +135,8 @@ ${tegels.map((x) => `    <li class="vb" data-thema="${esc(x.thema)}">
       teller.textContent = aantal + ' ${u.tegels}';
     });
   });
+  var gevraagd = new URLSearchParams(location.search).get('thema');
+  if (gevraagd) knoppen.forEach(function (k) { if (k.getAttribute('data-filter') === gevraagd) k.click(); });
 })();
 </script>
 <script src="../delen.js" defer></script>
